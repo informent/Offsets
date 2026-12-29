@@ -1,0 +1,308 @@
+{
+  "schema": "rebase.r6s.offset-verified.v2",
+  "generated_utc": "2026-12-22 18:38:31 UTC",
+  "status": "RUNTIME_VERIFIED_PLAYER_ENTITY_ESP_POSITIONS_HEALTH_TEAM_OPEN",
+  "warning": "Partial but runtime verified. Two global pointer slots, their used byte fields, and the live c_camera field layout were confirmed in multiexe PID 1624. No stable camera pointer anchor or actor/entity layout was recovered yet.",
+  "game": {
+    "name": "Tom Clancy's Rainbow Six Siege",
+    "steam_appid": 359550,
+    "steam_buildid": "27413004",
+    "install_dir": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Tom Clancy's Rainbow Six Siege",
+    "season_hint": "Y11S4.1.0 Operational Vital Signal era (from installed R6Status.ini version)",
+    "installed_version": "Y11S4.1.0_C10079330_D2435605_S126826_123591655",
+    "installed_version_source": "%LOCALAPPDATA%\\Ubisoft\\r6s\\R6Status.ini",
+    "r6status_checksum": "3775458018"
+  },
+  "images": {
+    "actual_loaded": {
+      "relative_path": "multiexe\\RainbowSix.exe",
+      "size_bytes": 346725952,
+      "sha256": "ABD91E3A21596E030418A43F61F597A2EAE6485EB8614DBC018D1EDD3E77025C",
+      "preferred_image_base": "0x140000000",
+      "size_of_image": "0x15C87000",
+      "entry_rva": "0x1325A00C"
+    },
+    "root_launcher_stub": {
+      "relative_path": "RainbowSix.exe",
+      "size_bytes": 357506120,
+      "sha256": "942374C8609B301EDAB8D8F0CF965934235B0643D73F14D0B1212DD54D66499E",
+      "preferred_image_base": "0x140000000",
+      "size_of_image": "0x166D0000",
+      "entry_rva": "0x13C9B7CC"
+    }
+  },
+  "runtime_probe": {
+    "pid_at_probe": 1552,
+    "aslr_module_base": "0x7ff68ef50000",
+    "method": "VirtualQueryEx found MEM_IMAGE at base+0x1000 with allocation base 0x7ff68ef50000",
+    "read_access": "DENIED",
+    "win32_error": "5 (ACCESS_DENIED)",
+    "ntstatus": "0xC0000022",
+    "notes": "ReadProcessMemory and NtReadVirtualMemory at the real image base and candidate BSS slots failed. Dynamically read pointer values are unavailable; ASLR base changes per launch.",
+    "additional_attempts": {
+      "MiniDumpWriteDump_original": "FAILED 0x80070005 E_ACCESSDENIED",
+      "PssCaptureSnapshot_VA_SPACE_0x800": "SUCCEEDED metadata only; documented not to capture page contents",
+      "PssCaptureSnapshot_VA_CLONE_0x1": "SUCCEEDED with PROCESS_ALL_ACCESS; clone memory mapped but ReadProcessMemory on clone also ACCESS_DENIED 5; MiniDump on clone failed 0x80070005; clone process disappeared after snapshot cleanup",
+      "symbol_server_PDB_lookup": "HTTP 404 for multiexe CodeView PDB on msdl.microsoft.com"
+    },
+    "elevated_retry": {
+      "is_admin": true,
+      "pid_of_diagnostic": 25408,
+      "image_base": "0x7ff68ef50000",
+      "ReadProcessMemory": "ACCESS_DENIED 5 at base and candidate BSS slots",
+      "MiniDumpWriteDump": "FAILED 0x80070005 for normal and full-memory flags"
+    },
+    "wer_live_dump_attempt": "WerReportAddDump S_OK; submit consent denied = WerDisabled 5; approved no-queue = WerDisabledQueue 7; approved out-of-process = WerReportQueued 1 but no .dmp/.cab appeared; no live dump produced"
+  },
+  "candidate_global_slots": [],
+  "candidate_global_slots_live_va_at_packaging": {},
+  "not_recovered": [
+    "validated team/local/health fields",
+    "stable root/global pointer to bucket array (scan vptr0x1376ec70 each run)",
+    "universal player selector invariant across all rounds/sides"
+  ],
+  "stale_signature_scan": {
+    "references": [
+      "r6-dumper 2020-04-07",
+      "r6-offset-dumper 2020-04-01",
+      "epic-r6-v9 2020-05-19",
+      "R6Updater 2020-11-12",
+      "R6-Cheat-Dumper 2023-04-03",
+      "rainbow-external 2025-08-05"
+    ],
+    "unique_label_pattern_pairs": 27,
+    "result": "All classic manager/patch signatures except the two candidate slots above had zero matches in actual multiexe .text. Root stub-only matches do not transfer."
+  },
+  "root_stub_only": {
+    "GameManager_legacy_match": {
+      "pattern": "48 8B 05 ?? ?? ?? ?? 8B 8E",
+      "match_rva": "0x8AA30C7",
+      "file_offset": "0x8AA24C7",
+      "target_rva": "0x15AA2D30",
+      "slot": "root .data BSS, zero-on-disk",
+      "valid_for_loaded_multiexe": false
+    }
+  },
+  "verified_offsets": {
+    "input_global_pointer_rva": "0x145768F0",
+    "input_object_flag_byte_offset": "0x31",
+    "outline_global_pointer_rva": "0x144804D8",
+    "outline_object_flag_byte_offset": "0x50",
+    "camera_view_matrix_offset": "0x180",
+    "camera_projection_matrix_offset": "0x1C0",
+    "camera_view_projection_offset": "0x200",
+    "camera_position_offset": "0x300",
+    "camera_resolution_offset": "0x340",
+    "classA_entity_transform_offset": "0x30",
+    "classA_entity_position_vec4_offset": "0x60",
+    "classA_entity_component_list_offset": "0xD8",
+    "classA_entity_component_count_flags_offset": "0xE0",
+    "player_entity_position_vec4_offset": "0x60",
+    "player_entity_transform_offset": "0x30",
+    "player_entity_component_list_offset": "0xD8"
+  },
+  "crash_snapshot_analysis": {
+    "dump": "RainbowSixHelper.exe.25444.dmp",
+    "image": "RainbowSixHelper.exe (same hash as root stub, NOT multiexe)",
+    "helper_load_base": "0x7ff6e0da0000",
+    "dump_sha256": "887391683F3D1EA345DDDD27E68542A1512887D312F9BAFF08BDC8AF07B263C6",
+    "exception_rva": "0x2cc914b",
+    "captured_segment": "full runtime .data RVA 0x14b33000 size 0x149775c",
+    "observed_pointer_at_0x15aa2d30": "0x7ff6f6842d50 = base+0x15aa2d50",
+    "identity": "legacy GameManager label NOT confirmed; pointer resolves to repeating 0x60-byte records, no field/entity/camera validation",
+    "valid_for_multiexe": false
+  },
+  "verified_global_slots": [
+    {
+      "id": "global_145768F0",
+      "rva": "0x145768F0",
+      "preferred_base_va": "0x1545768F0",
+      "runtime_slot_va": "0x7ff6a34c68f0",
+      "runtime_image_base": "0x7ff68ef50000",
+      "observed_pointer": "0x2585ad38",
+      "pointer_target_region": {
+        "base": "0x2585a000",
+        "size": "0x36000",
+        "type": "MEM_PRIVATE",
+        "protect": "PAGE_READWRITE"
+      },
+      "verified_field_offset": "0x31",
+      "field_size": 1,
+      "observed_field_value": 0,
+      "code_site_rvas": [
+        "0x1136820",
+        "0x1136840",
+        "0x1136869",
+        "0x1136F43",
+        "0x11370EB",
+        "0x1137393",
+        "0x1137494",
+        "0x113765F"
+      ],
+      "load_instruction": "mov r8, qword ptr [rip + 0x134400c9]",
+      "use_instruction": "cmp byte ptr [r8 + 0x31], 0",
+      "legacy_label": "InputManager pattern cluster (label not proven)"
+    },
+    {
+      "id": "global_144804D8",
+      "rva": "0x144804D8",
+      "preferred_base_va": "0x1544804D8",
+      "runtime_slot_va": "0x7ff6a33d04d8",
+      "runtime_image_base": "0x7ff68ef50000",
+      "observed_pointer": "0x7b478280",
+      "pointer_target_region": {
+        "base": "0x7b478000",
+        "size": "0x8000",
+        "type": "MEM_PRIVATE",
+        "protect": "PAGE_READWRITE"
+      },
+      "verified_field_offset": "0x50",
+      "field_size": 1,
+      "observed_field_value": 1,
+      "code_site_rvas": [
+        "0x117EA11"
+      ],
+      "load_instruction": "mov rax, qword ptr [rip + 0x13301ac0]",
+      "use_instruction": "mov byte ptr [rax + 0x50], 1",
+      "legacy_label": "Outline Thickness / Glow state (label not proven)"
+    }
+  ],
+  "runtime_verification": {
+    "date_local": "2026-12-22",
+    "pid": 19168,
+    "image": "multiexe\\RainbowSix.exe",
+    "image_base": "0x7ff68ef50000",
+    "method": "live kernel read of protected process followed by VirtualQueryEx and instruction-level dereference check",
+    "data_snapshot_sha256": "1f27efb584da82537d8dfd7a7e08531338b9d81f1300a8ef2924c1cc8b8e2e63",
+    "data_snapshot_size": 21581568,
+    "evidence": "evidence/runtime-verified.json",
+    "camera_object_anchor": "global RVA0x1447F2F8 encoded pointer decoded to P0x156eed920 then P+0xDD0 camera table; guard session-specific"
+  },
+  "note": "Observed pointer values and live VAs are session-specific because of ASLR. RVAs and relative object field offsets are the reusable values.",
+  "verified_camera_layout": {
+    "label": "c_camera anchored object O (runtime-confirmed)",
+    "runtime_pid": 1624,
+    "runtime_image_base": "0x7ff675180000",
+    "render_resolution": [
+      1904.0,
+      1044.0
+    ],
+    "object_definition": "O is the pointer stored in the registry and the address whose first qword is vtable base+0x134F2E58. O=C+0x40 where C was the earlier pre-vtable base. Offsets below are relative to O.",
+    "fields": {
+      "view_matrix": "+0x180 16 floats 4x4",
+      "projection_matrix": "+0x1C0 16 floats 4x4",
+      "view_projection": "+0x200 16 floats 4x4",
+      "world_position": "+0x300 3 floats",
+      "resolution": "+0x340 2 floats"
+    },
+    "validation": "For 8 live camera objects, float32(V@+0x180) multiplied by float32(P@+0x1C0) equals VP@+0x200 within 1.74e-6..5.01e-6. Position+forward projects to render center. Camera moved/updated between reads and V@P==VP remained true.",
+    "pointer_anchor": {
+      "global_rva": "0x1447F2F8",
+      "encoding": "encoded 64-bit pointer E",
+      "observed_E": "0x0cb1be3b4ca3049c",
+      "pointer_guard_lo_session": "0xf34b01b2eece307e",
+      "pointer_guard_hi_session": "0xfffabf8f091e0d02",
+      "decode": "P=((E XOR hi)-lo) mod 2^64",
+      "observed_decoded_P": "0x156eed920",
+      "P_vtable_at_plus_0xBF0": "base+0x13659C20",
+      "camera_pointer_table": "P+0xDD0 inline array of c_camera* O, index*8",
+      "validated_indices": [
+        11,
+        53,
+        54,
+        56,
+        58,
+        59,
+        63,
+        64
+      ],
+      "observed_O_examples": [
+        "0x136370010",
+        "0x136370BD0",
+        "0x136372350",
+        "0x136378550",
+        "0x136379350",
+        "0x136375B50",
+        "0x136376950",
+        "0x156F76250"
+      ],
+      "limit": "Guard values are session/thread-specific; without them relocate P by self-validating stack-cookie scan or camera vtable scan. Observed guard copied at stack addresses 0x17851a60 and0x17852770 only, not generic."
+    },
+    "static_camera_callback_rva": "0x332F470",
+    "static_camera_update_container_rva": "0x32948D0",
+    "evidence": [
+      "CAMERA_VERIFICATION.md",
+      "evidence/camera-objects-0707.json",
+      "evidence/camera-objects-0712.json"
+    ]
+  },
+  "verified_entity_node_layout": {
+    "label": "class-A entity node, runtime-validated but NOT yet identified as player-specific",
+    "vtable_rva": "0x1347FB88",
+    "constructor_rva": "0x24E73C0",
+    "allocated_size": "0x2E0",
+    "fields": {
+      "vptr": "+0x00",
+      "flags": "+0x08",
+      "row_vector_transform_4x4": "+0x30..+0x6F",
+      "world_position_vec4": "+0x60 (x,y,z,1)",
+      "component_list_pointer": "+0xD8",
+      "component_count_low30_flags": "+0xE0"
+    },
+    "validation": "Active class-A entities sampled: 178/800 pass rigid 4x4 transform test and positions project with live camera VP; inactive entries have zero matrices. Metadata recipe typeinfo=Q(vtable+0x58), extent=Q(typeinfo+0x24), hash=u32(typeinfo+0x1C) validated: classA extent0x2e0, derivedA-prime0x330, classB0x3a0, singleton0x238.",
+    "enumeration_scan_only": {
+      "bucket_record_vtable_rva": "0x1376ec70",
+      "record_size": "0x40",
+      "array_ptr": "+0x20",
+      "count_low16": "+0x28",
+      "index": "+0x30",
+      "note": "4568 bucket records, 270 nonempty arrays, 8798 entity entries; no static global pointer to bucket array found, so this is a scan-only enumeration source, not a stable O(1) chain."
+    },
+    "unresolved": [
+      "which entities are players",
+      "team/local/friendly-enemy discrimination",
+      "health/status/username",
+      "stable owning list/global pointer for per-frame O(1) ESP"
+    ]
+  },
+  "verified_player_entity": {
+    "class": "class-A entity family (vtable RVA0x1347FB88, size0x2E0) selected by component hashes",
+    "proof": "At freeze14:33:19 bodies 0x278a0ae00 (ncomp21) and0x21f113ee0(ncomp18) projected INSIDE a huge white-outlined teammate at render(1120,545) cw3.7 and(961,538) cw6.5. Re-read across14:33:19,14:33:56,14:34:17: only those two of4552 bodies moved; positions evolved e.g.(64.48,-10.35,31.74)->(70.16,7.34,32.44).",
+    "position": "+0x60 vec4 x,y,z,w; active test z>1 and (|x|>1 or |y|>1); inactive placeholders include(0,0,-100),(4.57,0,0)",
+    "transform": "+0x30 row-vector4x4",
+    "component_list": "+0xD8 pointer array; count=u32(+0xE0)&0x3fffffff",
+    "component_hash": "TI=Q(vt+0x58); hash=u32(Q(TI+0x1C)); extent=Q(TI+0x24)",
+    "core_hashes_example": [
+      "059238ec",
+      "0c6aa313",
+      "0cdef101",
+      "2552a653",
+      "41457671",
+      "57aa340f",
+      "6ae3af1b",
+      "7f9cda22",
+      "b084790e",
+      "c5f1ec3d",
+      "c663166e",
+      "d27cc131",
+      "ef5fe5d1",
+      "f7442357",
+      "f899fdd9",
+      "fbcbf3ba",
+      "fcd18519"
+    ],
+    "selector_example": "components contain 57aa340f,7f9cda22,0cdef101",
+    "bucket_records_example": {
+      "ally_candidate": "O=0x171b8d980 idx20 cnt4 id0x40000b09 hash64 0xb7e9a2b8709fe8e9",
+      "same_members_duplicate": "O=0x172252ac0 idx5 cnt4 id0x40000ff8",
+      "other_team_candidate": "O=0x172252a80 idx4 cnt5 id0x4000077e"
+    },
+    "caveat": "Bucket ids/contents and core hash extras shift by side/round; validate active bucket members each run. Team/local/health not yet validated."
+  },
+  "esp_proof": {
+    "script": "source/r6_esp_proof.py",
+    "image": "evidence/r6_esp_demo.png",
+    "result": "Two player boxes drawn on outlined teammate and adjacent teammate from live frame14:33:19. W2S uses row-vector VP@O+0x200.",
+    "limits": "Proof was on validated snapshot; later live run after round change selected buckets inactive because ids changed. Generic core-hash fallback plus bucket ids. No team/health/local labels."
+  }
+}

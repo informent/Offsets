@@ -1,0 +1,39 @@
+# ARC Raiders CL-1479628 offset pack (25 Dec 2026)
+# Values are hex unless stated. Source: live-verified ARC Raiders external build for CL-1479628.
+# Read-only external. Single self-contained exe, no separate driver files to map.
+
+# Global local-player pointer (qword at base + rva).
+static_local_player=0xF99BB10
+
+# LocalPlayer -> PlayerController -> UWorld -> ULevel -> Actors.
+local_player_controller=0xA0
+controller_player_state=0x408
+controller_acknowledged_pawn=0x428
+controller_root_component=0x258
+controller_world=0x1A0
+world_level_collections=0x320
+level_collection_stride=0x78
+level_collection_persistent_level=0x20
+level_actors=0x110
+level_actors_count=0x118
+
+# Vtables (RVA).
+player_character_vtable=0xD578430
+health_component_vtable=0xC8C9570
+arc_actor_vtable=0xD315FF0
+
+# Character actor.
+actor_root_component=0x258
+health_component=0xD70
+health_current=0x490
+health_max=0x360
+player_state=0x408
+follow_camera=0xC90
+camera_fov=0x15B0
+camera_transform=0x300
+
+# ARC robots: HealthComponent lookup starts at actor+0xD70 and is accepted only when the component vtable matches.
+arc_health_component=0xD70
+
+# Bones: SkeletalMeshComponent descriptor is read from the component; 97 joints resolved live.
+# Live validation: 24 Dec 2026, CL-1479628 in-raid (players, ARC, camera FOV 80, 97 bone skeleton).

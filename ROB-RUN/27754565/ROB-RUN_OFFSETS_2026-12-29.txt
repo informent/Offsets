@@ -1,0 +1,984 @@
+ROB RUN INTERNAL — UPDATED OFFSETS INFORMATION
+Generated: 2026-12-29
+Steam build: 27754565 (manifest appmanifest_4262460.acf)
+Unity: 6000.3.29f1 (96d2fe17529c)
+IL2CPP metadata version: 39
+
+Game files (dump 2026-12-29):
+  GameAssembly.dll: 162,353,152 bytes  SHA-256 70cf467457f22a15dfb1a8707e0ce2fa99eb630ecd891dac6b9335776419249e
+    PE TimeDateStamp: 0x6B3374BD   SizeOfImage: 0x9DBA000
+  global-metadata.dat: 33,350,388 bytes  SHA-256 830ca66da49b683889b0f62b64e247445e3b48db26bc6e0a5987384884f9f03b
+  global-metadata.dec.dat: 33,350,364 bytes  SHA-256 dc95bfed7cc233ee9a610996d4dd04e632f8047c58f2066549a0bb20f11fe1fd
+  Previous baseline: build 27672270 (2026-12-25), GameAssembly stamp 0x6B2E7582, size 0x99AB000
+
+GMEV metadata decryption (new key for build 27754565):
+  Key: 7564c9b27aa7fda4eed4e94401403a4fdaa08fb0ef6bd6db991e9cec2124de55
+  C1 bytes (XOR 0x5c) at GameAssembly RVA 0x889B4F0: 293895ee26fba1f8b288b5185d1c6613
+  C2 bytes (XOR 0x5c) at GameAssembly RVA 0x889B500: 86fcd3ecb3378a87c542c0b07d788209
+  XOR const 0x5c at RVA 0x889BE90
+  (Old build 27672270 key was 95cc1d33e38d56fcd43eaa5c4871c623c1187b8d421aaddc599884e4a75c98e2)
+  Updated scripts: E:\Palace-Lab\Workspace\out\robrun\scripts\redump.py and decrypt_gmev.py
+
+IL2CPP API exports in GameAssembly.dll (RVAs):
+  il2cpp_domain_get                  0x69D640
+  il2cpp_domain_get_assemblies       0x69D650
+  il2cpp_assembly_get_image          0x69D2A0
+  il2cpp_image_get_name              0x69D2A0
+  il2cpp_class_from_name             0x69D300
+  il2cpp_class_get_method_from_name  0x69D3B0
+  il2cpp_class_get_type              0x5D49D0
+  il2cpp_type_get_object             0x69E550
+  il2cpp_runtime_invoke              0x69DED0
+  il2cpp_thread_attach               0x69E340
+  il2cpp_thread_detach               0x69E360
+  il2cpp_array_length                0x69D260
+  il2cpp_gchandle_new                0x69DA20
+  il2cpp_gchandle_get_target         0x69DA10
+  il2cpp_object_unbox                0x67F0A0
+  il2cpp_class_get_name              0x69D3D0
+  il2cpp_class_get_fields            0x69D380
+  il2cpp_field_get_name              0x69D2A0
+  il2cpp_field_get_offset            0x69D6B0
+  il2cpp_object_get_class            0x69D2A0
+  il2cpp_array_object_header_size    0x605550
+  kArrayDataOffset=0x20  kArrayLengthOffset=0x18
+
+UnityPlayer.dll RVAs (new build):
+  Screen.get_width                   0x714FD10
+  Screen.get_height                  0x714FB60
+  Camera.get_main                    0x711C3F0
+  Camera.WorldToScreenPoint (1 arg)  0x711A520
+  Camera.get_fieldOfView             0x711BD10
+  Component.get_transform            0x71B8800
+  Transform.get_position             0x71DB7F0
+  Transform.get_forward              0x71DAF10
+  Transform.get_right                0x71DB890
+  Transform.get_up                   0x71DBA80
+  Object.FindObjectsOfType           0x71C8E60
+  Cursor.get_lockState               0x718CA00
+  Cursor.set_lockState               0x718CA30
+  Cursor.set_visible                 0x718CA70
+
+Wrapper layouts (new build):
+  xex<T> / xeq<T>: value @ +0x18, handler @ +0x20  (xeq<int> getter 0x74D140 reads [rcx+0x18];
+                   xeq<bool> setter 0x3049BE0 writes [rcx+0x18]; xeq<Vector3> 0xA6B7A0 writes 12 bytes @0x18)
+  rnu<T>: backing rni<T> @ +0x10, wrapped rnf<T> @ +0x10 (rnf<T> wraps xex<T> @ +0x10)
+  Old yzw-style wrapper detection now matches class name prefix 'rnf'.
+
+CHANGED NAMESPACES (old build 27672270 -> new build 27754565):
+[type_info_slot_rva] None -> None
+    battle_camera_model: 0x8B82F68 -> 0x8F2B930
+    battle_character_model: 0x8B488B0 -> 0x8F53C78
+    battle_entities_updater: 0x8AE3008 -> 0x8EDC248
+    battle_model: 0x8AD3028 -> 0x8EDC690
+    game: 0x8B4B968 -> 0x8EB1EB0
+    game_model: 0x8B4B698 -> 0x8EB1658
+    game_models: 0x8AD0C78 -> 0x8EDA0F0
+    inventory_item_descriptions: 0x8B1DB88 -> 0x8F63A80
+    inventory_slot: 0x8AC5060 -> 0x8F1B130
+    localization_settings: 0x8B0C690 -> 0x8F01E60
+    target_character_rules: 0x8B834F8 -> 0x8F286E0
+    world_entities: 0x8AD51F8 -> 0x8F1A5B8
+[unity_entry] vtt -> swn
+[game] ago -> yer
+    start_game_processor: 0x88 -> 0x90
+[main_chain] None -> None
+    battle_model: 0x20 -> 0x50
+    game_model: 0xC8 -> 0xD0
+    global_model: 0x98 -> 0x28
+[global_model] tws -> kml
+    party_model: 0x228 -> 0x338
+[party_model] wmi -> mvb
+    actual_members: 0x30 -> 0xC0
+[party_member_model] wmy -> mvo
+[battle_party_member_data] btp -> dmx
+[battle] zdd -> pen
+    entities: 0xC0 -> 0x4A0
+    player_battle_model: 0x450 -> 0x4B8
+    time: 0x5C0 -> 0x4A8
+    world_entities: 0x528 -> 0x518
+[battle_entities] zxl -> pct
+    local_player_entity: 0x40 -> 0x88
+    models: 0x58 -> 0x50
+    world_entities: 0xD8 -> 0x60
+[player_entity] nub -> iie
+    server_character: 0x28 -> 0x20
+[world_entities] eqj -> rlw
+[character] ilb -> aoy
+[character_center_position_model] idh -> azg
+[physics_character_config] dhy -> efv
+[knockout_model] ypo -> rko
+[item_in_hands] yty -> rmz
+[crouch_model] isy -> ajz
+[character_data] bbp -> dyj
+[character_private_data] bbw -> dye
+[character_public_data] bbc -> dyz
+[character_common_data] bbh -> dyl
+[character_config] dnp -> efo
+[in_vehicle_model] ycd -> rtc
+[vehicle_model] yxx -> rcx
+[car_model] iii -> ads
+[helicopter_model] ycq -> rtx
+[battle_entities_updater] zxq -> ped
+    battle_entities_model: 0x150 -> 0xC0
+    battle_model: 0x158 -> 0x30
+    battle_screen_content: 0x178 -> 0x168
+    character_views: 0xE8 -> 0xC8
+    global_model: 0x50 -> 0xE0
+    raycast_model: 0x168 -> 0x138
+[character_view] hzm -> foc
+[character_animation] hzf -> fol
+[character_weapon_animation] hnn -> ffq
+[limb_ik] vhq -> skg
+[head_control] hkh -> fuv
+[torso_control] hrb -> fbk
+[health] yfb -> rqa
+[container_model] igd -> acr
+[loot_object_model] ynj -> rft
+[static_loot_object_model] ynm -> rfq
+[random_loot_object_model] ynq -> rfx
+[static_loot_object_description] xcd -> cws
+[random_loot_object_description] xcg -> cwa
+[cash_loot_node_model] idf -> azq
+[cargo_model] iye -> aaa
+[hide_object_model] ych -> rti
+[location_hide_object_description] dxl -> eck
+[supported_build_manifest] None -> None
+    pe_size_of_image: 0x99AB000 -> 0x9DBA000
+    pe_time_date_stamp: 0x6B2E7582 -> 0x6B3374BD
+
+KEY RUNTIME CLASS LAYOUTS (new names and offsets):
+[main_chain] new_class=None old_class=None
+    unity_entry_game = 0x28
+    game_model = 0xD0
+    battle_model = 0x50
+    global_model = 0x28
+[game] new_class=yer old_class=yiu
+    updaters = 0x20
+    steam_adapter = 0x58
+    start_game_processor = 0x90
+[start_game_processor] new_class=aeb old_class=yly
+    screen_manager = 0x50
+[screen_manager] new_class=agh old_class=yir
+    current_updater = 0x58
+[battle_screen_updater] new_class=zex old_class=fle
+    updater = 0x20
+[start_game_screen_updater] new_class=aro old_class=yjb
+    battle_updaters = 0x68
+[battle_updater] new_class=zet old_class=flb
+    battle_entities_updater = 0x88
+    battle_model = 0x40
+    battle_player_updater = 0x3E8
+    battle_aim_target_updater = 0x208
+    leave_on_afk_updater = 0x48
+[battle_player_updater] new_class=lhr old_class=qwf
+    battle_input_updater = 0x10
+[battle_aim_target_updater] new_class=zed old_class=fli
+    cinemachine_brain = 0xA8
+[global_model] new_class=kml old_class=mwt
+    party_model = 0x338
+    region_user_customization_version = 0x370
+    region_user_skin_center_model = 0x270
+    region_user_model = 0x20
+[battle_entities_updater] new_class=ped old_class=fzc
+    battle_entities_model = 0xC0
+    battle_screen_content = 0x168
+    battle_model = 0x30
+    global_model = 0xE0
+    physics_scene_model = 0xA0
+    raycast_model = 0x138
+    location_screen_view_model = 0x140
+    character_views = 0xC8
+[battle_entities] new_class=pct old_class=fzy
+    models = 0x50
+    world_entities = 0x60
+    local_player_entity = 0x88
+    physics_scene_model = 0x48
+    character_slots = 0xC8
+[party_model] new_class=mvb old_class=kcm
+    actual_members = 0xC0
+[party_member_model] new_class=mvo old_class=kcu
+    battle_data = 0x38
+[battle_party_member_data] new_class=dmx old_class=xmc
+    entity_id_wrapper = 0x40
+    health_wrapper = 0x50
+    knockout_phase_wrapper = 0xA0
+[player_entity] new_class=iie old_class=tbt
+    client_model = 0x30
+    server_character = 0x20
+[character] new_class=aoy old_class=sqq
+    private_model = 0x10
+    id = 0x38
+    data = 0x40
+    config = 0x48
+    transform = 0x58
+    replicated_transform = 0x60
+    look_direction = 0x70
+    velocity = 0xB8
+    is_dead = 0xF0
+    skeleton_animation = 0x130
+    skeleton = 0x138
+    weapon = 0x150
+    crouch = 0x160
+    item_in_hands = 0x170
+    nickname_model = 0x1C0
+    in_vehicle = 0x1D0
+    state = 0x1E8
+    stance = 0x1F8
+    customization_model = 0x238
+    customization_version_model = 0x240
+    player_battle_model = 0x260
+    current_weapon_skin = 0x310
+    center_position = 0x298
+    role = 0x210
+    shot_args = 0xF8
+[character_view] new_class=foc old_class=wyf
+    movement = 0x20
+    animation = 0x28
+    with_weapon_animation = 0x30
+    head_position = 0xE8
+    battle_assistance_view = 0x138
+[character_data] new_class=dyj old_class=xxr
+    common = 0x20
+    private_data = 0x28
+    public_data = 0x30
+[character_common_data] new_class=dyl old_class=xxc
+    role_wrapper = 0x20
+    dead_wrapper = 0xE0
+    vehicle_entity_id_wrapper = 0xF0
+    knockout_end_wrapper = 0x158
+    knockout_phase_wrapper = 0x160
+    revive_end_wrapper = 0x170
+[character_private_data] new_class=dye old_class=xxh
+    health_wrapper = 0x38
+[character_public_data] new_class=dyz old_class=xxg
+    nickname_wrapper = 0x48
+[character_center_position_model] new_class=azg old_class=svc
+    position_model = 0x10
+    crouch_model = 0x18
+    physics_character_config = 0x20
+    knockout_model = 0x28
+[character_config] new_class=efo old_class=vtr
+    maximum_health = 0x28
+    critical_health = 0x2C
+[physics_character_config] new_class=efv old_class=vwy
+    stand_length = 0x1C
+    crouch_length = 0x20
+[health] new_class=rqa old_class=nrq
+    private_to_health = 0x1B0
+    current_wrapper = 0x10
+    dead_wrapper = 0x18
+    maximum = 0x20
+[loot_object_model] new_class=rft old_class=nwi
+    taken_wrapper = 0x10
+[static_loot_object_model] new_class=rfq old_class=nwz
+    description = 0x18
+[random_loot_object_model] new_class=rfx old_class=nwv
+    item_data = 0x18
+    description = 0x20
+[container_model] new_class=acr old_class=sip
+    id = 0x10
+    description = 0x18
+    interaction_position = 0x20
+    position = 0x28
+    empty_wrapper = 0x38
+[cargo_model] new_class=aaa old_class=snp
+    id = 0x18
+    description = 0x28
+    transform = 0x30
+    interaction_position = 0x38
+[cash_loot_node_model] new_class=azq old_class=sle
+    amount_data = 0x10
+    description = 0x18
+[hide_object_model] new_class=rti old_class=ncc
+    entity_id = 0x10
+    description = 0x18
+[location_hide_object_description] new_class=eck old_class=vzd
+    position = 0x30
+    interaction_position = 0x4C
+[vehicle_model] new_class=rcx old_class=nzl
+    id = 0x10
+    transform = 0x28
+    type_description = 0x118
+[car_model] new_class=ads old_class=ssf
+    id = 0x10
+    description = 0x78
+    transform = 0xC0
+[helicopter_model] new_class=rtx old_class=nrv
+    id = 0x10
+    description = 0x48
+    transform = 0x70
+[door_model] new_class=ymh old_class=nhc
+    description_model = 0x10
+    state = 0x30
+    position = 0x38
+    open_close_request = 0x48
+[world_entities] new_class=rlw old_class=lgg
+    battle_characters = 0x18
+    containers = 0x20
+    access_entities = 0x28
+    loot = 0x38
+    doors = 0x48
+    vehicles = 0x58
+    cars = 0x60
+    helicopters = 0x68
+    static_loot_objects = 0x98
+    random_loot_objects = 0xA0
+    interact_entities = 0xA8
+    loot_nodes = 0xB0
+    security_panels = 0xB8
+    cargo = 0xC8
+    building_cargos = 0x100
+    hide_objects = 0x1B0
+    cash_loot_nodes = 0x268
+    points_of_interest = 0x270
+    loot_inventories = 0x160
+    container_inventories = 0x168
+    storage_boxes = 0x128
+    hide_objects_readonly = 0x598
+
+FULL CATALOG (all namespaces/fields in internal/src/catalog.hpp, catalog '2026.12.29.1'):
+[module_rva] class=None (special)
+    unity_game_object_manager = 0x2277BB8
+[runtime_root_slot_rva] class=None (special)
+    unity_entry = 0
+    battle_entities_updater = 0
+    cinemachine_brain = 0
+[type_info_slot_rva] class=None (special)
+    battle_camera_model = 0x8F2B930
+    battle_model = 0x8EDC690
+    game_models = 0x8EDA0F0
+    target_character_rules = 0x8F286E0
+    inventory_slot = 0x8F1B130
+    inventory_item_descriptions = 0x8F63A80
+    localization_settings = 0x8F01E60
+    game = 0x8EB1EB0
+    game_model = 0x8EB1658
+    battle_entities_updater = 0x8EDC248
+    world_entities = 0x8F1A5B8
+    battle_character_model = 0x8F53C78
+[unity_game_object_manager] class=None (special)
+    active_head = 0x20
+    node_next = 0x08
+    node_object = 0x10
+    object_components = 0x20
+    object_component_count = 0x30
+    component_stride = 0x10
+    component_slot = 0x08
+    component_handle = 0x18
+[unity_entry] class=swn (mapped)
+    game = 0x28
+[game] class=yer (mapped)
+    updaters = 0x20
+    steam_adapter = 0x58
+    start_game_processor = 0x90
+[start_game_processor] class=aeb (mapped)
+    screen_manager = 0x50
+[screen_manager] class=agh (mapped)
+    current_updater = 0x58
+[battle_screen_updater] class=zex (mapped)
+    updater = 0x20
+[start_game_screen_updater] class=aro (mapped)
+    battle_updaters = 0x68
+[battle_updater] class=zet (mapped)
+    battle_entities_updater = 0x88
+    battle_model = 0x40
+    battle_player_updater = 0x3E8
+    battle_aim_target_updater = 0x208
+    leave_on_afk_updater = 0x48
+[leave_on_afk_updater] class=pla (mapped)
+    last_action_time = 0x10
+[battle_player_updater] class=lhr (mapped)
+    battle_input_updater = 0x10
+[battle_aim_target_updater] class=zed (mapped)
+    cinemachine_brain = 0xA8
+[battle_input_updater] class=vyr (mapped)
+    input_data_model = 0x18
+[battle_input_data_model] class=vyk (mapped)
+    has_new_input = 0x10
+    input_data = 0x18
+[battle_input_data] class=ezn (mapped)
+    is_shot = 0x2C
+    shot_player_time_offset = 0x30
+    shot_simulated_time_offset = 0x34
+[steam_adapter] class=tlt (mapped)
+    model = 0x38
+[steam_model] class=tlh (mapped)
+    friends = 0x40
+[steam_friend] class=tlu (mapped)
+    steam_id = 0x30
+    nickname = 0x18
+    public_id = 0x28
+[managed_list] class=None (special)
+    items = 0x10
+    size = 0x18
+    array_data = 0x20
+[il2cpp_object] class=None (special)
+    klass = 0x00
+[il2cpp_class] class=None (special)
+    name = 0x10
+    namespaze = 0x18
+    static_fields = 0xB8
+    vtable = 0x138
+    virtual_invoke_data_size = 0x10
+[game_models_static_fields] class=None (special)
+    references = 0x00
+[target_character_rules_static_fields] class=None (special)
+    default_mask = 0x00
+    mask = 0x04
+[battle_distances_config] class=gfb (mapped)
+    hidden_start_distance = 0x40
+    hidden_start_distance_squared = 0x44
+[managed_delegate] class=None (special)
+    target = 0x40
+[semantic_description_closure] class=None (ambiguous)
+    value = 0x10
+[localized_string] class=None (special)
+    table_reference_name = 0x20
+    table_reference_type = 0x2C
+    table_reference_guid = 0x30
+    table_entry_key_id = 0x40
+    current_value = 0xA0
+    current_loading_operation_handle = 0xF0
+[localization_settings] class=None (special)
+    string_database = 0x30
+[localized_database] class=None (special)
+    table_operations = 0x80
+[localization_async_operation] class=None (special)
+    result_entry = 0x10
+[localization_table_entry] class=None (special)
+    data = 0x20
+[localization_table_entry_data] class=None (special)
+    localized = 0x18
+[localization_table] class=None (special)
+    shared_data = 0x28
+[localization_string_table] class=None (special)
+    entries = 0x18
+[localization_shared_table_data] class=None (special)
+    collection_name = 0x18
+    collection_guid_string = 0x20
+    collection_guid = 0x40
+[enum_item] class=None (special)
+    id = 0x10
+    index = 0x18
+[main_chain] class=None (special)
+    unity_entry_game = 0x28
+    game_model = 0xD0
+    battle_model = 0x50
+    global_model = 0x28
+[global_model] class=kml (mapped)
+    party_model = 0x338
+    region_user_customization_version = 0x370
+    region_user_skin_center_model = 0x270
+    region_user_model = 0x20
+[region_user_model] class=cgg (mapped)
+    customization_model = 0x70
+[skin_center_model] class=fgl (mapped)
+    customization_model = 0x48
+[party_model] class=mvb (mapped)
+    actual_members = 0xC0
+[party_member_model] class=mvo (mapped)
+    battle_data = 0x38
+[battle_party_member_data] class=dmx (mapped)
+    entity_id_wrapper = 0x40
+    health_wrapper = 0x50
+    knockout_phase_wrapper = 0xA0
+[battle] class=pen (mapped)
+    battle_room = 0x18
+    time = 0x4A8
+    rotation_input = 0x40
+    battle_input_model = 0x50
+    entities = 0x4A0
+    aim_target = 0x198
+    network_status = 0x220
+    camera = 0x360
+    battle_assistance_model = 0x0
+    character_slots = 0x4D0
+    player_battle_model = 0x4B8
+    world_entities = 0x518
+    voice_chat_battle_room = 0x608
+[region_user_battle_room] class=izg (mapped)
+    battle_mode = 0x20
+[time_model] class=vxo (mapped)
+    server_now = 0x58
+[set_now] class=None (special)
+    time = 0x10
+[battle_input_model] class=ezt (mapped)
+    shot_player_time_offset = 0x3C
+    shot_simulated_time_offset = 0x40
+[character_slots] class=izc (mapped)
+    dictionary = 0x10
+[character_slot] class=None (special)
+    data = 0x10
+    nickname = 0x20
+[character_slot_data] class=bbf (mapped)
+    entity_id = 0x20
+    public_id = 0x28
+    clan_tag = 0x30
+    eos_product_user_id = 0x38
+[managed_string] class=None (special)
+    length = 0x10
+    characters = 0x14
+    maximum_characters = 64
+[battle_entities] class=pct (mapped)
+    models = 0x50
+    world_entities = 0x60
+    local_player_entity = 0x88
+    physics_scene_model = 0x48
+    character_slots = 0xC8
+[battle_character_entity] class=None (ambiguous)
+    client_model = 0x40
+    server_model = 0x20
+    simulated_model = 0x30
+[player_entity] class=iie (mapped)
+    client_model = 0x30
+    server_character = 0x20
+[customization_model] class=yqh (mapped)
+    data = 0x10
+[customization_data] class=bac (mapped)
+    beard = 0x28
+    body = 0x30
+    hair = 0x38
+    head = 0x40
+    hair_color = 0x48
+    skin_color = 0x70
+    bag = 0x78
+    mask = 0x80
+    eye_color = 0x88
+    mark = 0x90
+    keychain = 0x98
+    female_body = 0xA8
+    female_hair = 0xB0
+    female_head = 0xB8
+    female_hair_color = 0xC0
+    female_skin_color = 0xD8
+    female_bag = 0xE0
+    female_mask = 0xE8
+    female_eye_color = 0xF0
+    female_makeup = 0xF8
+    female_makeup_eye_color = 0x100
+    female_makeup_lip_color = 0x108
+    female_mark = 0x110
+    female_keychain = 0x118
+[customization_version_model] class=yqo (mapped)
+    data = 0x10
+[world_entities] class=rlw (mapped)
+    battle_characters = 0x18
+    containers = 0x20
+    access_entities = 0x28
+    loot = 0x38
+    doors = 0x48
+    vehicles = 0x58
+    cars = 0x60
+    helicopters = 0x68
+    static_loot_objects = 0x98
+    random_loot_objects = 0xA0
+    interact_entities = 0xA8
+    loot_nodes = 0xB0
+    security_panels = 0xB8
+    cargo = 0xC8
+    building_cargos = 0x100
+    hide_objects = 0x1B0
+    cash_loot_nodes = 0x268
+    points_of_interest = 0x270
+    loot_inventories = 0x160
+    container_inventories = 0x168
+    storage_boxes = 0x128
+    hide_objects_readonly = 0x598
+[character] class=aoy (mapped)
+    private_model = 0x10
+    id = 0x38
+    data = 0x40
+    config = 0x48
+    transform = 0x58
+    replicated_transform = 0x60
+    look_direction = 0x70
+    velocity = 0xB8
+    is_dead = 0xF0
+    skeleton_animation = 0x130
+    skeleton = 0x138
+    weapon = 0x150
+    crouch = 0x160
+    item_in_hands = 0x170
+    nickname_model = 0x1C0
+    in_vehicle = 0x1D0
+    state = 0x1E8
+    stance = 0x1F8
+    customization_model = 0x238
+    customization_version_model = 0x240
+    player_battle_model = 0x260
+    current_weapon_skin = 0x310
+    center_position = 0x298
+    role = 0x210
+    shot_args = 0xF8
+[character_client_model] class=hvo (mapped)
+    sqr_distance_to_player = 0x148
+[character_center_position_model] class=azg (mapped)
+    position_model = 0x10
+    crouch_model = 0x18
+    physics_character_config = 0x20
+    knockout_model = 0x28
+[physics_character_config] class=efv (mapped)
+    stand_length = 0x1C
+    crouch_length = 0x20
+[knockout_model] class=rko (mapped)
+    end_timestamp_data = 0x10
+    phase_data = 0x18
+[item_in_hands] class=rmz (mapped)
+    current = 0x10
+[crouch_model] class=ajz (mapped)
+    is_crouching_data = 0x10
+[inventory_item_model] class=ywy (mapped)
+    data = 0x10
+[inventory_slot_value] class=ytp (mapped)
+    payload_shift = 0x10
+    item_shift = 0x14
+    payload_mask = 0x1C
+    item_mask = 0x20
+[identified] class=Identified (mapped)
+    id = 0x10
+[character_data] class=dyj (mapped)
+    common = 0x20
+    private_data = 0x28
+    public_data = 0x30
+[character_private_data] class=dye (mapped)
+    health_wrapper = 0x38
+[character_public_data] class=dyz (mapped)
+    nickname_wrapper = 0x48
+[character_common_data] class=dyl (mapped)
+    role_wrapper = 0x20
+    dead_wrapper = 0xE0
+    vehicle_entity_id_wrapper = 0xF0
+    knockout_end_wrapper = 0x158
+    knockout_phase_wrapper = 0x160
+    revive_end_wrapper = 0x170
+[character_config] class=efo (mapped)
+    maximum_health = 0x28
+    critical_health = 0x2C
+[character_velocity] class=ixf (mapped)
+    value = 0x14
+[player_battle_model] class=yop (mapped)
+    weapon_skins = 0xE0
+[references_model] class=emf (mapped)
+    battle_distances_config = 0x88
+    battle_world_config = 0xD0
+    loot_config = 0x6A8
+    character_bags = 0x2E8
+    character_beards = 0x2F0
+    character_bodies = 0x2F8
+    character_eye_colors = 0x300
+    character_female_bodies = 0x308
+    character_female_hairs = 0x310
+    character_female_heads = 0x318
+    character_female_makeup_eye_colors = 0x320
+    character_female_makeup_lip_colors = 0x328
+    character_female_makeups = 0x330
+    character_female_marks = 0x338
+    character_hair_colors = 0x340
+    character_hairs = 0x348
+    character_heads = 0x350
+    character_keychains = 0x368
+    character_marks = 0x370
+    character_masks = 0x378
+    character_skin_colors = 0x380
+    weapon_skin_descriptions = 0xB00
+[battle_world_config] class=evz (mapped)
+    dead_character_leave_delay = 0x10
+[loot_config] class=dza (mapped)
+    character_loot_remove_delay = 0x18
+[read_only_enum] class=None (special)
+    items = 0x10
+[in_vehicle_model] class=rtc (mapped)
+    entity_id_data = 0x10
+    seat_slot_data = 0x18
+    vehicle_type_data = 0x20
+[primitive_model] class=None (ambiguous)
+    data = 0x10
+    value = 0x18
+[vehicle_model] class=rcx (mapped)
+    id = 0x10
+    transform = 0x28
+    type_description = 0x118
+[car_model] class=ads (mapped)
+    id = 0x10
+    description = 0x78
+    transform = 0xC0
+[helicopter_model] class=rtx (mapped)
+    id = 0x10
+    description = 0x48
+    transform = 0x70
+[vehicle_transform_model] class=ygd (mapped)
+    position_data = 0x10
+[shot_args] class=yix (mapped)
+    position_data = 0x10
+    direction_data = 0x18
+    weapon_data = 0x20
+    shot_start_offset_from_camera = 0x28
+[battle_camera] class=kjt (mapped)
+    position = 0x4C
+    orientation = 0x20
+    forward = 0x40
+    right = 0x64
+    up = 0x58
+    follow_distance = 0x70
+[cinemachine_brain] class=CinemachineBrain (mapped)
+    camera_state = 0x90
+    vertical_fov = 0x0
+    output_camera = 0x60
+    virtual_camera_lens = 0xB0
+[battle_entities_updater] class=ped (mapped)
+    battle_entities_model = 0xC0
+    battle_screen_content = 0x168
+    battle_model = 0x30
+    global_model = 0xE0
+    physics_scene_model = 0xA0
+    raycast_model = 0x138
+    location_screen_view_model = 0x140
+    character_views = 0xC8
+[location_screen_view_model] class=aqj (mapped)
+    sky_controller = 0x58
+[sky_controller] class=vfx (mapped)
+    settings = 0x20
+[sky_settings] class=vfd (mapped)
+    enable_dynamic_skybox = 0x28
+    wind_speed = 0x2C
+    wind_direction = 0x30
+    skybox_rotation = 0x34
+    skybox_color = 0x48
+    skybox_sun_color = 0x70
+    skybox_sun_scale = 0x80
+    enable_additional_glow_around_sun = 0x84
+    skybox_sun_glow_size = 0x88
+    skybox_sun_glow_intensity = 0x98
+    ambient_intensity = 0x164
+    enable_fog = 0x250
+    fog_color = 0x268
+    fog_density_1 = 0x2DC
+    fog_start_distance_1 = 0x2E8
+    fog_max_opacity_1 = 0x2EC
+[physics_scene_model] class=yof (mapped)
+    data = 0x10
+[battle_screen_content] class=zdv (mapped)
+    customizer_view_description = 0x270
+[battle_character_private_model] class=izf (mapped)
+    inventory = 0x150
+[view_descriptions] class=None (ambiguous)
+    list = 0x18
+[cosmetic_view_description] class=None (ambiguous)
+    identified = 0x10
+[identified_property] class=None (ambiguous)
+    id = 0x10
+[raycast_model] class=yvq (mapped)
+    inner_ignore_rigid_bodies = 0x0
+[character_view] class=foc (mapped)
+    movement = 0x20
+    animation = 0x28
+    with_weapon_animation = 0x30
+    head_position = 0xE8
+    battle_assistance_view = 0x138
+[character_movement_view] class=hzj (mapped)
+    transform = 0x20
+[battle_assistance_model] class=None (ambiguous)
+    targets = 0
+[battle_assistance_target_model] class=None (ambiguous)
+    main_target_point = 0
+    view = 0
+[battle_assistance_target_point] class=None (ambiguous)
+    reachable_by_raycast = 0
+[character_animation] class=fol (mapped)
+    head_control = 0x28
+    torso_control = 0x30
+[character_weapon_animation] class=ffq (mapped)
+    left_hand_ik = 0x58
+    right_hand_ik = 0x60
+    left_foot_ik = 0x68
+    right_foot_ik = 0x70
+[limb_ik] class=skg (mapped)
+    bones = 0x40
+[managed_array] class=None (special)
+    length = 0x18
+    data = 0x20
+[head_control] class=fuv (mapped)
+    neck = 0x20
+    head = 0x28
+    spine_top = 0x30
+[torso_control] class=fbk (mapped)
+    root = 0x20
+    spine2 = 0x28
+    spine3 = 0x30
+[unity_transform] class=None (special)
+    native = 0x10
+[native_transform] class=None (special)
+    game_object = 0x20
+    hierarchy = 0x28
+    hierarchy_index = 0x30
+[transform_hierarchy] class=None (special)
+    count = 0x10
+    local_trs = 0x18
+    parent_indices = 0x20
+    native_transforms = 0x30
+    trs_stride = 0x30
+[unity_game_object] class=None (special)
+    name = 0x50
+[managed_dictionary] class=None (special)
+    buckets = 0x10
+    entries = 0x18
+    count = 0x20
+    version = 0x2C
+    array_data = 0x20
+    int_pointer_entry_size = 0x18
+    entry_hash = 0x00
+    entry_key = 0x08
+    entry_value = 0x10
+    maximum_entries = 512
+    maximum_world_entries = 16'384
+[transform] class=None (special)
+    x = 0x10
+    y = 0x14
+    z = 0x18
+    pitch = 0x1C
+    yaw = 0x20
+    roll = 0x24
+[health] class=rqa (mapped)
+    private_to_health = 0x1B0
+    current_wrapper = 0x10
+    dead_wrapper = 0x18
+    maximum = 0x20
+[loot_model] class=yhy (mapped)
+    id = 0x10
+    spawn_tick = 0x18
+    transform = 0x20
+    interaction_position = 0x28
+    bag_description = 0x30
+    role = 0x38
+    changed = 0x40
+[container_model] class=acr (mapped)
+    id = 0x10
+    description = 0x18
+    interaction_position = 0x20
+    position = 0x28
+    empty_wrapper = 0x38
+[location_container_description] class=dzv (mapped)
+    entity_id = 0x20
+    inventory_entity_id = 0x24
+[loot_node_model] class=yhd (mapped)
+    description = 0x10
+    empty_wrapper = 0x30
+[loot_node_description] class=xcr (mapped)
+    id = 0x20
+    position = 0x38
+    interaction_position = 0x54
+[loot_object_model] class=rft (mapped)
+    taken_wrapper = 0x10
+[static_loot_object_model] class=rfq (mapped)
+    description = 0x18
+[random_loot_object_model] class=rfx (mapped)
+    item_data = 0x18
+    description = 0x20
+[loot_object_item_description] class=xwq (mapped)
+    item_description_func = 0x20
+    count = 0x28
+[static_loot_object_description] class=cws (mapped)
+    id = 0x20
+    position = 0x30
+    interaction_position = 0x4C
+[random_loot_object_description] class=cwa (mapped)
+    id = 0x20
+    position = 0x24
+    interaction_position = 0x40
+[cash_loot_node_model] class=azq (mapped)
+    amount_data = 0x10
+    description = 0x18
+[cash_loot_node_description] class=dwv (mapped)
+    id = 0x20
+    position = 0x24
+    interaction_position = 0x30
+[cargo_model] class=aaa (mapped)
+    id = 0x18
+    description = 0x28
+    transform = 0x30
+    interaction_position = 0x38
+[cargo_description] class=dms (mapped)
+    rarity = 0x20
+    arrest_reward = 0x30
+    exchange_reward = 0x34
+[building_cargo_model] class=iim (mapped)
+    data_or_taken = 0x10
+    location_description = 0x18
+[location_building_cargo_description] class=dmz (mapped)
+    position = 0x24
+    static_cargo_description_func = 0x30
+[access_entity] class=iri (mapped)
+    description = 0x18
+    access_state = 0x30
+[door_model] class=ymh (mapped)
+    description_model = 0x10
+    state = 0x30
+    position = 0x38
+    open_close_request = 0x48
+[description_model] class=dyr (mapped)
+    value = 0x10
+[location_door_base_description] class=None (ambiguous)
+    door_description = 0x18
+[security_panel_model] class=yiw (mapped)
+    description = 0x18
+[point_of_interest_model] class=ylx (mapped)
+    description = 0x38
+[hide_object_model] class=rti (mapped)
+    entity_id = 0x10
+    description = 0x18
+[location_hide_object_description] class=eck (mapped)
+    position = 0x30
+    interaction_position = 0x4C
+[loot_inventory] class=yhi (mapped)
+    name = 0x18
+    clan_tag = 0x20
+    public_id = 0x28
+    inventory = 0x30
+[container_inventory] class=ige (mapped)
+    inventory = 0x18
+[inventory_model] class=yws (mapped)
+    slots = 0x18
+[inventory_slots] class=ytu.ytk (mapped)
+    dictionary = 0x10
+[inventory_slot] class=yth (mapped)
+    item_model = 0x18
+[inventory_item_description] class=xqf (mapped)
+    type = 0x20
+    rarity = 0x30
+    ammo_func = 0x68
+    sell_price_modifier_func = 0x80
+    sell_price_func = 0x88
+[inventory_item_price_closure] class=xqf.xqc (mapped)
+    description = 0x10
+    base_price = 0x18
+[ammo_description] class=xmq (mapped)
+    base_price = 0x20
+    sell_price_modifier_func = 0x28
+[inventory_item_sell_price_modifier] class=xqj (mapped)
+    modifier = 0x20
+[position_model] class=ywl (mapped)
+    x = 0x10
+    y = 0x14
+    z = 0x18
+[radius_interact] class=None (special)
+    position_model = 0x10
+[supported_build_manifest] class=None (special)
+    pe_time_date_stamp = 0x6B3374BD
+    pe_size_of_image = 0x9DBA000
+[network_status_model] class=zas (new)
+    ping = 0x10
+    lost_packet = 0x18
+    lost_input = 0x1C
+    has_connection = 0x24
+[player_client_model] class=nui (new)
+    recoil_model = 0x2D8
+
+BUILD / DEPLOY ARTIFACTS (clean builds 2026-12-29):
+  internal\build\robrun_internal.dll : 2,725,888 bytes  SHA-256 2295470F44EA8709F2B6B1222CC83087C5AF5490770F6BECAED731DC5C058F4B
+  loader-gui\build\robrun_loader.exe: 6,517,248 bytes  SHA-256 1B59213454EDB46D (patched resources: clean payloads embedded)
+  driver\build\robrun_km_wr0.exe    : 227,328 bytes  SHA-256 31EAE6A488FE75FB
+  driver\build\robrun_km_cli.exe    : 534,016 bytes  SHA-256 200844A74D18C257
+  driver\build\robrun_km_inject.exe : 804,864 bytes  SHA-256 5324D80146C4A398
+  robrun_internal.dll catalog 2026.12.29.1 rebuilt with build.ps1 -Clean;
+  injector --selfcheck PASS and --local-test PASS; leak scan 0 markers (http:// 1, https:// 50).

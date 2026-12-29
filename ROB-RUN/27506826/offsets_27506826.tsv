@@ -1,0 +1,635 @@
+class	namespace	typedef_index	class_line	member_kind	offset	name_or_signature	rva	decl_line	static
+PlayerEntityModel	Game.Battle.EntityModel.Player	8771	366344	field	0x18	<ClientModel>k__BackingField		366348	false
+PlayerEntityModel	Game.Battle.EntityModel.Player	8771	366344	field	0x20	<ServerModel>k__BackingField		366350	false
+PlayerEntityModel	Game.Battle.EntityModel.Player	8771	366344	field	0x28	PublicId		366351	false
+PlayerEntityModel	Game.Battle.EntityModel.Player	8771	366344	method		public void .ctor(int id, GlobalModel globalModel, BattleCharacterModel serverModel, BattleCharacterSlotModel battleCharacterSlotModel, SettlementBonusModel settlementBonusModel, LocationDescription locationDescription, InventoryModels inventoryModels, WorldEntitiesModel worldEntitiesModel, ISetNow now, DirtyCashModel laptopDirtyCashModel) { }	0xB9A140	366359	
+PlayerEntityModel	Game.Battle.EntityModel.Player	8771	366344	method		public PlayerClientModel get_ClientModel() { }	0x745A60	366363	
+PlayerEntityModel	Game.Battle.EntityModel.Player	8771	366344	method		public BattleCharacterModel get_ServerModel() { }	0x709150	366367	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x138	<EquipContexts>k__BackingField		365965	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x140	<PocketsContexts>k__BackingField		365967	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x148	<InventoryContexts>k__BackingField		365969	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x150	<PlayerShotsModel>k__BackingField		365971	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x158	<HitMarkerModel>k__BackingField		365973	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x160	<PredictHitsModel>k__BackingField		365975	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x168	<PlayerTurningModel>k__BackingField		365977	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x170	<PopupDamageModel>k__BackingField		365979	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x178	<ReceivedDamageModel>k__BackingField		365981	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x180	<BusySlotsModel>k__BackingField		365983	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x188	<BlockedSlotsModel>k__BackingField		365985	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x190	<BuyBlockedSlotsModel>k__BackingField		365987	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x198	<LockedTraderItemByLocationTier>k__BackingField		365989	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x1A0	<LockedTraderItemByVendorTree>k__BackingField		365991	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x1A8	<NewAvailableItemsByVendor>k__BackingField		365993	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x1B0	<BlockedEntitiesModel>k__BackingField		365995	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x1B8	<InventoryProgressItemModel>k__BackingField		365997	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x1C0	<InventoryIntention>k__BackingField		365999	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x1C8	<LootSoundModel>k__BackingField		366001	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x1D0	<GroupsInventoryItemsModel>k__BackingField		366003	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x1D8	<ChangedSlotsInventoryModel>k__BackingField		366005	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x1E0	<DamageArmorModel>k__BackingField		366007	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x1E8	<PlayerInVehicleModel>k__BackingField		366009	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x1F0	<LastSpawnPlotVehicleRequest>k__BackingField		366011	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x1F8	<InventoryShadowAreaModel>k__BackingField		366013	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x200	<MapVehicleTransformModel>k__BackingField		366015	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x208	<PlayerSurrenderArrestModel>k__BackingField		366017	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x210	<PlayerForceKnockoutEndModel>k__BackingField		366019	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x218	<PlayerDelayInputVehicleLeaveModel>k__BackingField		366021	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x220	<KillOtherCharacterModel>k__BackingField		366023	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x228	<CameraModel>k__BackingField		366025	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x230	<UseItemModel>k__BackingField		366027	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x238	<UseReloadWeapon>k__BackingField		366029	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x240	<UsePlateRule>k__BackingField		366031	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x248	<SingleUseItemRule>k__BackingField		366033	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x250	<UseItemsRule>k__BackingField		366035	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x258	<DirtyCashIncomeModel>k__BackingField		366037	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x260	<PlayerCameraTypeModel>k__BackingField		366039	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x268	<AccelerationWeightSpeed>k__BackingField		366041	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x270	<CharacterInSmokescreenModel>k__BackingField		366043	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x278	<IsInsideClanBattleFlagZone>k__BackingField		366045	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x280	<SkinCenterModel>k__BackingField		366047	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x288	<IsTeleported>k__BackingField		366049	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x290	<HitsCacheModel>k__BackingField		366051	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x298	<KinematicUseCooldownModel>k__BackingField		366053	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x2A0	<ImmunePopupModel>k__BackingField		366055	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x2A8	<DesiredYawModel>k__BackingField		366057	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x2B0	<AutoLootAfterBreak>k__BackingField		366059	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x2B8	<RecoilModel>k__BackingField		366061	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x2C0	<FakeSpreadModel>k__BackingField		366063	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x2C8	<PlayerInsidePlotModel>k__BackingField		366065	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	field	0x2D0	IsActualData		366066	false
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public void .ctor(GlobalModel globalModel, BattleCharacterModel model, long publicId, SettlementBonusModel settlementBonusModel, LocationDescription locationDescription, InventoryModels inventoryModels, WorldEntitiesModel worldEntitiesModel, ISetNow now, DirtyCashModel laptopDirtyCashModel) { }	0xB69E50	366123	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public EquipItemMoveContext[] get_EquipContexts() { }	0x851F00	366127	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public PocketItemMoveContext[] get_PocketsContexts() { }	0x851E60	366131	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public InventoryItemMoveContext[] get_InventoryContexts() { }	0x851DB0	366135	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public PlayerShotsModel get_PlayerShotsModel() { }	0x8520A0	366139	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public HitMarkerModel get_HitMarkerModel() { }	0x851E80	366143	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public PredictHitsModel get_PredictHitsModel() { }	0x851E90	366147	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public PlayerTurningModel get_PlayerTurningModel() { }	0x852010	366151	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public PopupDamageModel get_PopupDamageModel() { }	0x851EC0	366155	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public ReceivedDamageModel get_ReceivedDamageModel() { }	0x866860	366159	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public BusySlotsModel get_BusySlotsModel() { }	0x866870	366163	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public BlockedSlotsModel get_BlockedSlotsModel() { }	0x851F10	366167	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public BlockedSlotsModel get_BuyBlockedSlotsModel() { }	0x851E00	366171	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public BlockedSlotsModel get_LockedTraderItemByLocationTier() { }	0x851DA0	366175	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public BlockedSlotsModel get_LockedTraderItemByVendorTree() { }	0x851D80	366179	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public NewAvailableItemsModel get_NewAvailableItemsByVendor() { }	0x851D70	366183	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public BlockedEntitiesModel get_BlockedEntitiesModel() { }	0x851D60	366187	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public InventoryProgressItemModel get_InventoryProgressItemModel() { }	0x851D90	366191	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public InventoryIntention get_InventoryIntention() { }	0x851EF0	366195	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public LootSoundModel get_LootSoundModel() { }	0x851F70	366199	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public GroupsInventoryItemsModel get_GroupsInventoryItemsModel() { }	0x851DC0	366203	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public ChangedSlotsInventoryModel get_ChangedSlotsInventoryModel() { }	0x851E30	366207	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public DamageArmorModel get_DamageArmorModel() { }	0x852090	366211	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public PlayerInVehicleModel get_PlayerInVehicleModel() { }	0x852080	366215	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public RequestModel<string> get_LastSpawnPlotVehicleRequest() { }	0x866BA0	366219	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public InventoryShadowAreaModel get_InventoryShadowAreaModel() { }	0x866520	366223	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public MapTransformModel get_MapVehicleTransformModel() { }	0x866BB0	366227	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public PlayerSurrenderArrestModel get_PlayerSurrenderArrestModel() { }	0x851FE0	366231	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public PlayerForceKnockoutEndModel get_PlayerForceKnockoutEndModel() { }	0x866BD0	366235	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public PlayerDelayInputVehicleLeaveModel get_PlayerDelayInputVehicleLeaveModel() { }	0x851F40	366239	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public KillOtherCharacterModel get_KillOtherCharacterModel() { }	0x866730	366243	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public PlayerCameraModel get_CameraModel() { }	0x8669D0	366247	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public UseItemModel get_UseItemModel() { }	0x851EA0	366251	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public UseReloadWeapon get_UseReloadWeapon() { }	0x851FA0	366255	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public UsePlate get_UsePlateRule() { }	0x851EB0	366259	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public SingleUseItem get_SingleUseItemRule() { }	0x851E70	366263	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public UseItemsRule get_UseItemsRule() { }	0x851EE0	366267	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public DirtyCashIncomeModel get_DirtyCashIncomeModel() { }	0x852020	366271	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public PlayerCameraTypeModel get_PlayerCameraTypeModel() { }	0x851F50	366275	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public float get_AccelerationWeightSpeed() { }	0xB6B5F0	366279	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public void set_AccelerationWeightSpeed(float value) { }	0xB6B620	366283	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public CharacterInSmokescreenModel get_CharacterInSmokescreenModel() { }	0x852040	366287	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public bool get_IsInsideClanBattleFlagZone() { }	0xB6B600	366291	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public void set_IsInsideClanBattleFlagZone(bool value) { }	0xB6B630	366295	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public SkinCenterModel get_SkinCenterModel() { }	0x852000	366299	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public bool get_IsTeleported() { }	0xB6B610	366303	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public void set_IsTeleported(bool value) { }	0xB6B640	366307	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public HitsCacheModel get_HitsCacheModel() { }	0x851E20	366311	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public ClientCooldownModel get_KinematicUseCooldownModel() { }	0x851E10	366315	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public ClientImmunePopupModel get_ImmunePopupModel() { }	0x851FB0	366319	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public DesiredYawModel get_DesiredYawModel() { }	0x851FF0	366323	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public AutoLootAfterBreakColliderModel get_AutoLootAfterBreak() { }	0x851ED0	366327	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public RecoilModel get_RecoilModel() { }	0x851FC0	366331	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public PlayerFakeSpreadModel get_FakeSpreadModel() { }	0x851F20	366335	
+PlayerClientModel	Game.Battle.EntityModel.Player	8770	365961	method		public PlayerInsidePlotModel get_PlayerInsidePlotModel() { }	0x852030	366339	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x10	<PrivateModel>k__BackingField		197480	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x18	<Events>k__BackingField		197482	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x20	<GroundedEvent>k__BackingField		197484	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x28	<SwimmingStartEvent>k__BackingField		197486	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x30	<EnteredDeepWaterEvent>k__BackingField		197488	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x38	<Id>k__BackingField		197490	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x40	<Data>k__BackingField		197492	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x48	<Config>k__BackingField		197494	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x50	<BodyIdModel>k__BackingField		197496	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x58	<Transform>k__BackingField		197498	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x60	<ReplicatedTransform>k__BackingField		197500	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x68	<LastPositionModel>k__BackingField		197502	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x70	<LookDirection>k__BackingField		197504	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x78	<ReplicatedLookDirection>k__BackingField		197506	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x80	<TurningModel>k__BackingField		197508	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x88	<LastLookDirection>k__BackingField		197510	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x90	<InputsModel>k__BackingField		197512	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x98	<Input>k__BackingField		197514	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0xA0	<LastInput>k__BackingField		197516	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0xA8	<MoveInput>k__BackingField		197518	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0xB0	<LookDirectionInput>k__BackingField		197520	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0xB8	<Velocity>k__BackingField		197522	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0xC0	<FireModel>k__BackingField		197524	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0xC8	<CharacterControllerState>k__BackingField		197526	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0xD0	<CharacterControllerGroundModel>k__BackingField		197528	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0xD8	<GroundConstraintsModel>k__BackingField		197530	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0xE0	<WaterConstraintsModel>k__BackingField		197532	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0xE8	<CharacterControllerWaterModel>k__BackingField		197534	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0xF0	<IsDead>k__BackingField		197536	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0xF8	<ShotArgsModel>k__BackingField		197538	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x100	<ShotResultModel>k__BackingField		197540	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x108	<ShotInterpolationModel>k__BackingField		197542	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x110	<DamageImmuneModel>k__BackingField		197544	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x118	<MoveDirectionModel>k__BackingField		197546	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x120	<HitBoxAccess>k__BackingField		197548	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x128	<HitBoxId>k__BackingField		197550	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x130	<SkeletonAnimationModel>k__BackingField		197552	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x138	<SkeletonModel>k__BackingField		197554	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x140	<Animator>k__BackingField		197556	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x148	<IsSprintingModel>k__BackingField		197558	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x150	<Weapon>k__BackingField		197560	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x158	<WeaponReload>k__BackingField		197562	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x160	<CrouchModel>k__BackingField		197564	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x168	<QuickSlotSelectProgress>k__BackingField		197566	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x170	<ItemInHandsModel>k__BackingField		197568	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x178	<ExitModel>k__BackingField		197570	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x180	<CharacterSpeedModel>k__BackingField		197572	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x188	<ItemActionProcess>k__BackingField		197574	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x190	<ThrowItem>k__BackingField		197576	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x198	<PhysicsContactEvents>k__BackingField		197578	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x1A0	<UsableItemModel>k__BackingField		197580	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x1A8	<ThrowableItemModel>k__BackingField		197582	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x1B0	<EnterLeaveVehicleRequestModel>k__BackingField		197584	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x1B8	<HasArmor>k__BackingField		197586	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x1C0	<Nickname>k__BackingField		197588	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x1C8	<WeaponClickTickIndex>k__BackingField		197590	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x1D0	<InVehicleModel>k__BackingField		197592	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x1D8	<CarInput>k__BackingField		197594	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x1E0	<HelicopterInput>k__BackingField		197596	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x1E8	<StateModel>k__BackingField		197598	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x1F0	<RigidBodyEnabled>k__BackingField		197600	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x1F8	<BattleStanceModel>k__BackingField		197602	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x200	<ArmedModel>k__BackingField		197604	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x208	<IsBackgroundReload>k__BackingField		197606	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x210	<Role>k__BackingField		197608	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x218	<RestoreHealthModel>k__BackingField		197610	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x220	<ChangeRoleTickIndexModel>k__BackingField		197612	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x228	<DeserterModel>k__BackingField		197614	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x230	<DesiredYawModel>k__BackingField		197616	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x238	<CustomizationModel>k__BackingField		197618	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x240	<CustomizationVersionModel>k__BackingField		197620	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x248	<AoiModel>k__BackingField		197622	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x250	<SurrenderCommandModel>k__BackingField		197624	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x258	<ArrestTargetModel>k__BackingField		197626	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x260	<PlayerBattleModel>k__BackingField		197628	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x268	<BecomeRobberModel>k__BackingField		197630	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x270	<RobberInventoryCostModel>k__BackingField		197632	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x278	<ThreatenTs>k__BackingField		197634	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x280	<LootNotification>k__BackingField		197636	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x288	<ShotDebugInfoModel>k__BackingField		197638	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x290	<MeleeAttackModel>k__BackingField		197640	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x298	<CenterPosition>k__BackingField		197642	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x2A0	<KnockoutModel>k__BackingField		197644	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x2A8	<RevivalModel>k__BackingField		197646	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x2B0	<SubscribeEntities>k__BackingField		197648	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x2B8	<RoleTimeModel>k__BackingField		197650	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x2C0	<ClientNotifications>k__BackingField		197652	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x2C8	<BreakColliderModel>k__BackingField		197654	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x2D0	<CopCustomizeModel>k__BackingField		197656	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x2D8	<KnockdownModel>k__BackingField		197658	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x2E0	<KnockdownLeaveStateModel>k__BackingField		197660	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x2E8	<EmotionModel>k__BackingField		197662	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x2F0	<CargoModel>k__BackingField		197664	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x2F8	<ValidationModel>k__BackingField		197666	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x300	<BlindedEffectModel>k__BackingField		197668	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x308	<YawTowardsWorldObjectsModel>k__BackingField		197670	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x310	<CurrentWeaponSkin>k__BackingField		197672	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x318	<SurrenderStateModel>k__BackingField		197674	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x320	<CapsuleColliderParams>k__BackingField		197676	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x328	<ImmuneStateModel>k__BackingField		197678	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x330	<IsLeftShoulderView>k__BackingField		197680	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x338	<HasMovementIntention>k__BackingField		197682	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x340	<BribeModel>k__BackingField		197684	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x348	<ProlongedInteractionModel>k__BackingField		197686	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	field	0x350	<TimeFalling>k__BackingField		197688	false
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public void .ctor(int id, BattleCharacterConfig config, BattleCharacterData data, PlayerBattleModel playerBattleModel, IReplicationGridLayers replicationGridLayers) { }	0x4255400	197800	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public BattleCharacterPrivateModel get_PrivateModel() { }	0x74B600	197804	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public EventsModel get_Events() { }	0x745A60	197808	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IEventModel get_GroundedEvent() { }	0x709150	197812	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IEventModel get_SwimmingStartEvent() { }	0x708000	197816	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IEventModel get_EnteredDeepWaterEvent() { }	0x718E70	197820	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public int get_Id() { }	0x718EC0	197824	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public BattleCharacterData get_Data() { }	0x7481A0	197828	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public BattleCharacterConfig get_Config() { }	0x7A0200	197832	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public BodyIdModel get_BodyIdModel() { }	0x808840	197836	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public PhysicsBodyId get_BodyId() { }	0x4257D50	197839	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ITransformModel get_Transform() { }	0x808850	197843	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public CharacterReplicatedTransformModel get_ReplicatedTransform() { }	0x80A200	197847	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public LastPositionModel get_LastPositionModel() { }	0x80A210	197851	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public LookDirectionModel get_LookDirection() { }	0x80A2E0	197855	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ReplicatedLookDirectionModel get_ReplicatedLookDirection() { }	0x840660	197859	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public TurningModel get_TurningModel() { }	0x850A60	197863	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public LastLookDirectionModel get_LastLookDirection() { }	0x80A2B0	197867	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public InputsModel get_InputsModel() { }	0x708F90	197871	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public InputModel get_Input() { }	0x850A50	197875	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public InputModel get_LastInput() { }	0x708FC0	197879	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public VectorInputModel get_MoveInput() { }	0x80A290	197883	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public LookDirectionInputModel get_LookDirectionInput() { }	0x80A1B0	197887	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public CharacterVelocityModel get_Velocity() { }	0x852050	197891	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public FireModel get_FireModel() { }	0x852060	197895	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPrimitiveModel<CharacterControllerStateDescription> get_CharacterControllerState() { }	0x852070	197899	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public CharacterControllerGroundModel get_CharacterControllerGroundModel() { }	0x840650	197903	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public GroundConstraintsModel get_GroundConstraintsModel() { }	0x840670	197907	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public WaterConstraintsModel get_WaterConstraintsModel() { }	0x8405E0	197911	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public CharacterControllerWaterModel get_CharacterControllerWaterModel() { }	0x7A99B0	197915	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPrimitiveModel<bool> get_IsDead() { }	0x851E40	197919	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ShotArgsModel get_ShotArgsModel() { }	0x7AD510	197923	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ShotResultModel get_ShotResultModel() { }	0x851E50	197927	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ShotInterpolationModel get_ShotInterpolationModel() { }	0x851F60	197931	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public DamageImmuneModel get_DamageImmuneModel() { }	0x851FD0	197935	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IMoveDirectionModel get_MoveDirectionModel() { }	0x805FE0	197939	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IHitBoxAccessModel get_HitBoxAccess() { }	0x851F30	197943	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public HitBoxIdModel get_HitBoxId() { }	0x851F80	197947	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public SkeletonAnimationModel get_SkeletonAnimationModel() { }	0x851F90	197951	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public SkeletonModel get_SkeletonModel() { }	0x851F00	197955	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public BattleCharacterAnimatorModel get_Animator() { }	0x851E60	197959	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPrimitiveModel<bool> get_IsSprintingModel() { }	0x851DB0	197963	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IWeaponModel get_Weapon() { }	0x8520A0	197967	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public WeaponReloadModel get_WeaponReload() { }	0x851E80	197971	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public CrouchModel get_CrouchModel() { }	0x851E90	197975	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public QuickSlotSelectProgressModel get_QuickSlotSelectProgress() { }	0x852010	197979	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ItemInHandsModel get_ItemInHandsModel() { }	0x851EC0	197983	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public CharacterExitModel get_ExitModel() { }	0x866860	197987	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public CharacterSpeedModel get_CharacterSpeedModel() { }	0x866870	197991	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ItemActionProcessModel get_ItemActionProcess() { }	0x851F10	197995	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ThrowItemModel get_ThrowItem() { }	0x851E00	197999	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IEventsSet<BattleCharacterContactEventData> get_PhysicsContactEvents() { }	0x851DA0	198003	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public UsableItemModel get_UsableItemModel() { }	0x851D80	198007	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ThrowableItemModel get_ThrowableItemModel() { }	0x851D70	198011	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public EnterLeaveVehicleRequestModel get_EnterLeaveVehicleRequestModel() { }	0x851D60	198015	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPrimitiveModel<bool> get_HasArmor() { }	0x851D90	198019	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPrimitiveModel<string> get_Nickname() { }	0x851EF0	198023	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPrimitiveModel<int> get_WeaponClickTickIndex() { }	0x851F70	198027	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public InVehicleModel get_InVehicleModel() { }	0x851DC0	198031	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public BattleCharacterCarInputModel get_CarInput() { }	0x851E30	198035	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public BattleCharacterHelicopterInputModel get_HelicopterInput() { }	0x852090	198039	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IBattleCharacterStateModel get_StateModel() { }	0x852080	198043	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IRigidBodyEnabledModel get_RigidBodyEnabled() { }	0x866BA0	198047	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public BattleStanceModel get_BattleStanceModel() { }	0x866520	198051	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ArmedModel get_ArmedModel() { }	0x866BB0	198055	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPrimitiveModel<bool> get_IsBackgroundReload() { }	0x851FE0	198059	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPrimitiveModel<PlayerRoleDescription> get_Role() { }	0x866BD0	198063	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public RestoreHealthModel get_RestoreHealthModel() { }	0x851F40	198067	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ChangeRoleTickIndexModel get_ChangeRoleTickIndexModel() { }	0x866730	198071	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public DeserterModel get_DeserterModel() { }	0x8669D0	198075	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public DesiredYawModel get_DesiredYawModel() { }	0x851EA0	198079	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ICustomizationModel get_CustomizationModel() { }	0x851FA0	198083	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ICustomizationVersionModel get_CustomizationVersionModel() { }	0x851EB0	198087	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public EntityAoiModel get_AoiModel() { }	0x851E70	198091	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public SurrenderCommandModel get_SurrenderCommandModel() { }	0x851EE0	198095	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ArrestTargetModel get_ArrestTargetModel() { }	0x852020	198099	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public PlayerBattleModel get_PlayerBattleModel() { }	0x851F50	198103	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public BecomeRobberModel get_BecomeRobberModel() { }	0x851DF0	198107	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public RobberInventoryCostModel get_RobberInventoryCostModel() { }	0x852040	198111	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPrimitiveModel<long> get_ThreatenTs() { }	0x851DD0	198115	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public BattleCharacterLootNotificationModel get_LootNotification() { }	0x852000	198119	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IShotDebugInfoModel get_ShotDebugInfoModel() { }	0x851DE0	198123	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public MeleeAttackModel get_MeleeAttackModel() { }	0x851E20	198127	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPositionModel get_CenterPosition() { }	0x851E10	198131	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public KnockoutModel get_KnockoutModel() { }	0x851FB0	198135	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public RevivalModel get_RevivalModel() { }	0x851FF0	198139	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public SubscribeEntitiesModel get_SubscribeEntities() { }	0x851ED0	198143	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public RoleTimeModel get_RoleTimeModel() { }	0x851FC0	198147	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IClientNotificationsCollection get_ClientNotifications() { }	0x851F20	198151	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public BreakColliderModel get_BreakColliderModel() { }	0x852030	198155	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public CopCustomizeModel get_CopCustomizeModel() { }	0x8665F0	198159	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public KnockdownModel get_KnockdownModel() { }	0x866600	198163	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public KnockdownLeaveStateModel get_KnockdownLeaveStateModel() { }	0x866B90	198167	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public EmotionModel get_EmotionModel() { }	0x866940	198171	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public CharacterCargoModel get_CargoModel() { }	0x866910	198175	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public CharacterValidationModel get_ValidationModel() { }	0x866780	198179	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPrimitiveModel<BlindedEffectDescription> get_BlindedEffectModel() { }	0x866790	198183	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public YawTowardsWorldObjectsModel get_YawTowardsWorldObjectsModel() { }	0x866A30	198187	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPrimitiveModel<WeaponSkinDescription> get_CurrentWeaponSkin() { }	0x866A20	198191	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public SurrenderStateModel get_SurrenderStateModel() { }	0x866AA0	198195	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ICapsuleColliderParamsModel get_CapsuleColliderParams() { }	0x8665A0	198199	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public CharacterImmuneStateModel get_ImmuneStateModel() { }	0x866590	198203	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPrimitiveModel<bool> get_IsLeftShoulderView() { }	0x866B50	198207	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPrimitiveModel<bool> get_HasMovementIntention() { }	0x866C80	198211	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public BribeModel get_BribeModel() { }	0x866760	198215	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public ProlongedInteractionModel get_ProlongedInteractionModel() { }	0x866890	198219	
+BattleCharacterModel	Models.Models.BattleCharacter	4336	197476	method		public IPrimitiveModel<long> get_TimeFalling() { }	0x866510	198223	
+TransformModel	Models.Models.TransformModel	3453	157413	field	0x10	_x		157417	false
+TransformModel	Models.Models.TransformModel	3453	157413	field	0x18	_y		157418	false
+TransformModel	Models.Models.TransformModel	3453	157413	field	0x20	_z		157419	false
+TransformModel	Models.Models.TransformModel	3453	157413	field	0x28	_rx		157420	false
+TransformModel	Models.Models.TransformModel	3453	157413	field	0x30	_ry		157421	false
+TransformModel	Models.Models.TransformModel	3453	157413	field	0x38	_rz		157422	false
+TransformModel	Models.Models.TransformModel	3453	157413	method		public void .ctor(IPrimitiveData<float> x, IPrimitiveData<float> y, IPrimitiveData<float> z, IPrimitiveData<float> rx, IPrimitiveData<float> ry, IPrimitiveData<float> rz) { }	0x835FB0	157437	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public float get_X() { }	0x4145F20	157440	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public float get_Y() { }	0x4145F70	157443	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public float get_Z() { }	0x4145FC0	157446	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public float get_Rx() { }	0x4145E30	157449	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public void set_Rx(float value) { }	0x4146010	157452	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public float get_Ry() { }	0x4145ED0	157455	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public void set_Ry(float value) { }	0x4146050	157458	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public float get_Rz() { }	0x4145E80	157461	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public void set_Rz(float value) { }	0x4146030	157464	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public float get_Pitch() { }	0x4145E30	157467	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public void set_Pitch(float value) { }	0x4146010	157470	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public float get_Yaw() { }	0x4145ED0	157473	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public void set_Yaw(float value) { }	0x4146050	157476	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public float get_Roll() { }	0x4145E80	157479	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public void set_Roll(float value) { }	0x4146030	157482	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public void SetPosition(float x, float y, float z) { }	0x4145C70	157485	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public void SetPosition(in Vector3 position) { }	0x4145BD0	157488	
+TransformModel	Models.Models.TransformModel	3453	157413	method		public override string ToString() { }	0x4145CE0	157491	
+TransformModel	Models.Models.TransformModel	3453	157413	method		private void Models.Models.TransformModel.ITransformModel.SetPosition(in Vector3 position) { }	0x4145BD0	157494	
+HealthModel	Models.Models.Health	3946	178322	field	0x10	_health		178325	false
+HealthModel	Models.Models.Health	3946	178322	field	0x18	_isDead		178326	false
+HealthModel	Models.Models.Health	3946	178322	field	0x20	_maxAmount		178327	false
+HealthModel	Models.Models.Health	3946	178322	field	0x24	_criticalHealth		178328	false
+HealthModel	Models.Models.Health	3946	178322	method		public void .ctor(IPrimitiveData<int> health, IPrimitiveModel<bool> isDead, int maxAmount, int criticalHealth) { }	0x2450B30	178340	
+HealthModel	Models.Models.Health	3946	178322	method		public bool get_IsDead() { }	0x41DF5E0	178343	
+HealthModel	Models.Models.Health	3946	178322	method		public void set_IsDead(bool value) { }	0x41DF6E0	178346	
+HealthModel	Models.Models.Health	3946	178322	method		public bool get_IsFull() { }	0x41DF630	178349	
+HealthModel	Models.Models.Health	3946	178322	method		public bool get_IsCriticalHealth() { }	0x41DF590	178352	
+HealthModel	Models.Models.Health	3946	178322	method		public float get_Ratio() { }	0x41DF680	178355	
+HealthModel	Models.Models.Health	3946	178322	method		public int get_MaxAmount() { }	0x747C20	178358	
+HealthModel	Models.Models.Health	3946	178322	method		public int get_Amount() { }	0x41DF540	178361	
+HealthModel	Models.Models.Health	3946	178322	method		public void SetHealth(int value) { }	0x41DF4E0	178364	
+HealthModel	Models.Models.Health	3946	178322	method		public void Damage(int damage) { }	0x41DF370	178367	
+HealthModel	Models.Models.Health	3946	178322	method		public void Heal(int amount) { }	0x41DF420	178370	
+PlayerBattleData	Models.Data	5020	217891	field	0x20	<LastKillTickIndex>k__BackingField		217895	false
+PlayerBattleData	Models.Data	5020	217891	field	0x28	<ReadyCheckStatus>k__BackingField		217897	false
+PlayerBattleData	Models.Data	5020	217891	field	0x30	<CopName>k__BackingField		217899	false
+PlayerBattleData	Models.Data	5020	217891	field	0x38	<CopClanTag>k__BackingField		217901	false
+PlayerBattleData	Models.Data	5020	217891	field	0x40	<CopPublicId>k__BackingField		217903	false
+PlayerBattleData	Models.Data	5020	217891	field	0x48	<Vehicles>k__BackingField		217905	false
+PlayerBattleData	Models.Data	5020	217891	field	0x50	<LastKnockoutTickIndex>k__BackingField		217907	false
+PlayerBattleData	Models.Data	5020	217891	field	0x58	<HasMark>k__BackingField		217909	false
+PlayerBattleData	Models.Data	5020	217891	field	0x60	<MarkX>k__BackingField		217911	false
+PlayerBattleData	Models.Data	5020	217891	field	0x68	<MarkY>k__BackingField		217913	false
+PlayerBattleData	Models.Data	5020	217891	field	0x70	<MarkZ>k__BackingField		217915	false
+PlayerBattleData	Models.Data	5020	217891	field	0x78	<LastSpawnVehicleTs>k__BackingField		217917	false
+PlayerBattleData	Models.Data	5020	217891	field	0x80	<PingMarkX>k__BackingField		217919	false
+PlayerBattleData	Models.Data	5020	217891	field	0x88	<PingMarkY>k__BackingField		217921	false
+PlayerBattleData	Models.Data	5020	217891	field	0x90	<PingMarkZ>k__BackingField		217923	false
+PlayerBattleData	Models.Data	5020	217891	field	0x98	<PingMarkTs>k__BackingField		217925	false
+PlayerBattleData	Models.Data	5020	217891	field	0xA0	<PingMarkType>k__BackingField		217927	false
+PlayerBattleData	Models.Data	5020	217891	field	0xA8	<SettlementCollectionSlots>k__BackingField		217929	false
+PlayerBattleData	Models.Data	5020	217891	field	0xB0	<SuicideTs>k__BackingField		217931	false
+PlayerBattleData	Models.Data	5020	217891	field	0xB8	<CryptoCoins>k__BackingField		217933	false
+PlayerBattleData	Models.Data	5020	217891	field	0xC0	<Coins>k__BackingField		217935	false
+PlayerBattleData	Models.Data	5020	217891	field	0xC8	<BankAccount>k__BackingField		217937	false
+PlayerBattleData	Models.Data	5020	217891	field	0xD0	<IsVehicleTrunkEmpty>k__BackingField		217939	false
+PlayerBattleData	Models.Data	5020	217891	field	0xD8	<IsCarUpgradesEmpty>k__BackingField		217941	false
+PlayerBattleData	Models.Data	5020	217891	field	0xE0	<SelectedWeaponQuickSlot>k__BackingField		217943	false
+PlayerBattleData	Models.Data	5020	217891	field	0xE8	<DeathTs>k__BackingField		217945	false
+PlayerBattleData	Models.Data	5020	217891	field	0xF0	<KillerName>k__BackingField		217947	false
+PlayerBattleData	Models.Data	5020	217891	field	0xF8	<KillerPublicId>k__BackingField		217949	false
+PlayerBattleData	Models.Data	5020	217891	field	0x100	<KillerClanTag>k__BackingField		217951	false
+PlayerBattleData	Models.Data	5020	217891	field	0x108	<DeathReason>k__BackingField		217953	false
+PlayerBattleData	Models.Data	5020	217891	field	0x110	<MovePlotCooldownEndTs>k__BackingField		217955	false
+PlayerBattleData	Models.Data	5020	217891	field	0x118	<VehicleType>k__BackingField		217957	false
+PlayerBattleData	Models.Data	5020	217891	field	0x120	<VehicleX>k__BackingField		217959	false
+PlayerBattleData	Models.Data	5020	217891	field	0x128	<VehicleZ>k__BackingField		217961	false
+PlayerBattleData	Models.Data	5020	217891	field	0x130	<IsChangingSpot>k__BackingField		217963	false
+PlayerBattleData	Models.Data	5020	217891	field	0x138	<PlotGrade>k__BackingField		217965	false
+PlayerBattleData	Models.Data	5020	217891	field	0x140	<GetLocationClanConquestObjectsCooldownEndTs>k__BackingField		217967	false
+PlayerBattleData	Models.Data	5020	217891	field	0x148	<Emotions>k__BackingField		217969	false
+PlayerBattleData	Models.Data	5020	217891	field	0x150	<WeaponSkins>k__BackingField		217971	false
+PlayerBattleData	Models.Data	5020	217891	field	0x158	<ShopPacks>k__BackingField		217973	false
+PlayerBattleData	Models.Data	5020	217891	field	0x160	<OwnedCharacterSkins>k__BackingField		217975	false
+PlayerBattleData	Models.Data	5020	217891	field	0x168	<ChangePlotVehicleRequestTs>k__BackingField		217977	false
+PlayerBattleData	Models.Data	5020	217891	field	0x170	<ChangePlotVehicleRequestAmount>k__BackingField		217979	false
+PlayerBattleData	Models.Data	5020	217891	field	0x178	<SendMessageInChatExpiringResourceTs>k__BackingField		217981	false
+PlayerBattleData	Models.Data	5020	217891	field	0x180	<SendMessageInChatExpiringResourceAmount>k__BackingField		217983	false
+PlayerBattleData	Models.Data	5020	217891	field	0x188	<GetLockedVendorTreeNodesPriceItemsCountExpiringResourceTs>k__BackingField		217985	false
+PlayerBattleData	Models.Data	5020	217891	field	0x190	<GetLockedVendorTreeNodesPriceItemsCountExpiringResourceAmount>k__BackingField		217987	false
+PlayerBattleData	Models.Data	5020	217891	field	0x198	<GetCashItemCountExpiringResourceTs>k__BackingField		217989	false
+PlayerBattleData	Models.Data	5020	217891	field	0x1A0	<GetCashItemCountExpiringResourceAmount>k__BackingField		217991	false
+PlayerBattleData	Models.Data	5020	217891	field	0x1A8	<RespawnCooldownEndTs>k__BackingField		217993	false
+PlayerBattleData	Models.Data	5020	217891	field	0x1B0	<Tattoos>k__BackingField		217995	false
+PlayerBattleData	Models.Data	5020	217891	field	0x1B8	<Crimes>k__BackingField		217997	false
+PlayerBattleData	Models.Data	5020	217891	field	0x1C0	<ImprisonmentYears>k__BackingField		217999	false
+PlayerBattleData	Models.Data	5020	217891	field	0x1C8	<ClaimedImprisonmentYears>k__BackingField		218001	false
+PlayerBattleData	Models.Data	5020	217891	field	0x1D0	<PrisonEnterType>k__BackingField		218003	false
+PlayerBattleData	Models.Data	5020	217891	field	0x1D8	<RealmAssetsValues>k__BackingField		218005	false
+PlayerBattleData	Models.Data	5020	217891	field	0x1E0	<IsRealmSessionConvertedToYears>k__BackingField		218007	false
+PlayerBattleData	Models.Data	5020	217891	field	0x1E8	<BeforePrisonRealmId>k__BackingField		218009	false
+PlayerBattleData	Models.Data	5020	217891	field	0x1F0	<BeforePrisonRealmCluster>k__BackingField		218011	false
+PlayerBattleData	Models.Data	5020	217891	field	0x1F8	<BeforePrisonRealmImprisonmentYears>k__BackingField		218013	false
+PlayerBattleData	Models.Data	5020	217891	field	0x200	<ImprisonmentYearsDailyLimit>k__BackingField		218015	false
+PlayerBattleData	Models.Data	5020	217891	field	0x208	<TutorialStep>k__BackingField		218017	false
+PlayerBattleData	Models.Data	5020	217891	field	0x210	<TutorialLastStepTs>k__BackingField		218019	false
+PlayerBattleData	Models.Data	5020	217891	field	0x218	<UpgradesHolderCarEntityId>k__BackingField		218021	false
+PlayerBattleData	Models.Data	5020	217891	field	0x220	<CarUpgradesHolderType>k__BackingField		218023	false
+PlayerBattleData	Models.Data	5020	217891	field	0x228	<PersonalDisconnectTs>k__BackingField		218025	false
+PlayerBattleData	Models.Data	5020	217891	field	0x230	<SelfSector>k__BackingField		218027	false
+PlayerBattleData	Models.Data	5020	217891	field	0x238	<FirstAidCabinets>k__BackingField		218029	false
+PlayerBattleData	Models.Data	5020	217891	field	0x240	<CopSalary>k__BackingField		218031	false
+PlayerBattleData	Models.Data	5020	217891	field	0x248	<HoldingCellReleaseTs>k__BackingField		218033	false
+PlayerBattleData	Models.Data	5020	217891	field	0x250	<RobberAuthorityPoints>k__BackingField		218035	false
+PlayerBattleData	Models.Data	5020	217891	field	0x258	<SpawnedVehicleData>k__BackingField		218037	false
+PlayerBattleData	Models.Data	5020	217891	field	0x260	<IsCopRewardBoxEmpty>k__BackingField		218039	false
+PlayerBattleData	Models.Data	5020	217891	field	0x268	<CopRewardBoxEntityId>k__BackingField		218041	false
+PlayerBattleData	Models.Data	5020	217891	field	0x270	<CopPreset>k__BackingField		218043	false
+PlayerBattleData	Models.Data	5020	217891	field	0x278	<BackupInventoryPoliceBadges>k__BackingField		218045	false
+PlayerBattleData	Models.Data	5020	217891	field	0x280	<WantedPoints>k__BackingField		218047	false
+PlayerBattleData	Models.Data	5020	217891	field	0x288	<CopCryBuffEndTs>k__BackingField		218049	false
+PlayerBattleData	Models.Data	5020	217891	field	0x290	<CopSirenBuffEndTs>k__BackingField		218051	false
+PlayerBattleData	Models.Data	5020	217891	field	0x298	<CopReinforcementBuffEndTs>k__BackingField		218053	false
+PlayerBattleData	Models.Data	5020	217891	field	0x2A0	<EOSIsRequesting>k__BackingField		218055	false
+PlayerBattleData	Models.Data	5020	217891	field	0x2A8	<EOSUpdateRoomTokenCooldownEndTs>k__BackingField		218057	false
+PlayerBattleData	Models.Data	5020	217891	field	0x2B0	<EOSClientBaseUrl>k__BackingField		218059	false
+PlayerBattleData	Models.Data	5020	217891	field	0x2B8	<EOSRoomToken>k__BackingField		218061	false
+PlayerBattleData	Models.Data	5020	217891	field	0x2C0	<UnlockedVendorTreeNodes>k__BackingField		218063	false
+PlayerBattleData	Models.Data	5020	217891	field	0x2C8	<CharacterLaundering>k__BackingField		218065	false
+PlayerBattleData	Models.Data	5020	217891	field	0x2D0	<RouletteReward>k__BackingField		218067	false
+PlayerBattleData	Models.Data	5020	217891	field	0x2D8	<PersonalRepositoryEntityId>k__BackingField		218069	false
+PlayerBattleData	Models.Data	5020	217891	field	0x2E0	<PoliceBadgeRepositoryEntityId>k__BackingField		218071	false
+PlayerBattleData	Models.Data	5020	217891	field	0x2E8	<PoliceBadgeRepositoryAmounts>k__BackingField		218073	false
+PlayerBattleData	Models.Data	5020	217891	field	0x2F0	<CurrencyExchangeExpiringResource>k__BackingField		218075	false
+PlayerBattleData	Models.Data	5020	217891	field	0x2F8	<VipEndTs>k__BackingField		218077	false
+PlayerBattleData	Models.Data	5020	217891	field	0x300	<Mailbox>k__BackingField		218079	false
+PlayerBattleData	Models.Data	5020	217891	field	0x308	<MailboxLastChangeTs>k__BackingField		218081	false
+PlayerBattleData	Models.Data	5020	217891	field	0x310	<CopRecruitingReadyCheckEndTs>k__BackingField		218083	false
+PlayerBattleData	Models.Data	5020	217891	field	0x318	<Achievements>k__BackingField		218085	false
+PlayerBattleData	Models.Data	5020	217891	field	0x320	<IsDebtPaid>k__BackingField		218087	false
+PlayerBattleData	Models.Data	5020	217891	field	0x328	<IsDebtImprisonmentYearsBonusUsed>k__BackingField		218089	false
+PlayerBattleData	Models.Data	5020	217891	field	0x330	<UsedTransactions>k__BackingField		218091	false
+PlayerBattleData	Models.Data	5020	217891	field	0x338	<BattlePassPoints>k__BackingField		218093	false
+PlayerBattleData	Models.Data	5020	217891	field	0x340	<BattlePassPointsOverflowToggle>k__BackingField		218095	false
+PlayerBattleData	Models.Data	5020	217891	field	0x348	<BattlePasses>k__BackingField		218097	false
+PlayerBattleData	Models.Data	5020	217891	method		public void .ctor(LocationBoundsModel locationBoundsModel) { }	0x433CAE0	218205	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_LastKillTickIndex() { }	0x709150	218209	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<PartyReadyCheckStatusDescription> get_ReadyCheckStatus() { }	0x708000	218213	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<string> get_CopName() { }	0x718E70	218217	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<string> get_CopClanTag() { }	0x743A40	218221	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_CopPublicId() { }	0x7481A0	218225	
+PlayerBattleData	Models.Data	5020	217891	method		public PlayerVehiclesData get_Vehicles() { }	0x7A0200	218229	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_LastKnockoutTickIndex() { }	0x808840	218233	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<bool> get_HasMark() { }	0x808850	218237	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<float> get_MarkX() { }	0x80A200	218241	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<float> get_MarkY() { }	0x80A210	218245	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<float> get_MarkZ() { }	0x80A2E0	218249	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_LastSpawnVehicleTs() { }	0x840660	218253	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<float> get_PingMarkX() { }	0x850A60	218257	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<float> get_PingMarkY() { }	0x80A2B0	218261	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<float> get_PingMarkZ() { }	0x708F90	218265	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_PingMarkTs() { }	0x850A50	218269	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<PingMarkTypeDescription> get_PingMarkType() { }	0x708FC0	218273	
+PlayerBattleData	Models.Data	5020	217891	method		public ReferenceMapData<CollectionTableSlotDescription, CollectionTableSlotData> get_SettlementCollectionSlots() { }	0x80A290	218277	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_SuicideTs() { }	0x80A1B0	218281	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_CryptoCoins() { }	0x852050	218285	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_Coins() { }	0x852060	218289	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<bool> get_BankAccount() { }	0x852070	218293	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<bool> get_IsVehicleTrunkEmpty() { }	0x840650	218297	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<bool> get_IsCarUpgradesEmpty() { }	0x840670	218301	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<QuickSlotDescription> get_SelectedWeaponQuickSlot() { }	0x8405E0	218305	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_DeathTs() { }	0x7A99B0	218309	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<string> get_KillerName() { }	0x851E40	218313	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_KillerPublicId() { }	0x7AD510	218317	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<string> get_KillerClanTag() { }	0x851E50	218321	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<DeathReasonDescription> get_DeathReason() { }	0x851F60	218325	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_MovePlotCooldownEndTs() { }	0x851FD0	218329	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<VehicleTypeDescription> get_VehicleType() { }	0x805FE0	218333	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_VehicleX() { }	0x851F30	218337	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_VehicleZ() { }	0x851F80	218341	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<bool> get_IsChangingSpot() { }	0x851F90	218345	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<PlotGradeDescription> get_PlotGrade() { }	0x851F00	218349	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_GetLocationClanConquestObjectsCooldownEndTs() { }	0x851E60	218353	
+PlayerBattleData	Models.Data	5020	217891	method		public EmotionsData get_Emotions() { }	0x851DB0	218357	
+PlayerBattleData	Models.Data	5020	217891	method		public WeaponSkinsData get_WeaponSkins() { }	0x8520A0	218361	
+PlayerBattleData	Models.Data	5020	217891	method		public SetData<ShopPackDescription> get_ShopPacks() { }	0x851E80	218365	
+PlayerBattleData	Models.Data	5020	217891	method		public OwnedCharacterSkinsData get_OwnedCharacterSkins() { }	0x851E90	218369	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_ChangePlotVehicleRequestTs() { }	0x852010	218373	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_ChangePlotVehicleRequestAmount() { }	0x851EC0	218377	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_SendMessageInChatExpiringResourceTs() { }	0x866860	218381	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_SendMessageInChatExpiringResourceAmount() { }	0x866870	218385	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_GetLockedVendorTreeNodesPriceItemsCountExpiringResourceTs() { }	0x851F10	218389	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_GetLockedVendorTreeNodesPriceItemsCountExpiringResourceAmount() { }	0x851E00	218393	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_GetCashItemCountExpiringResourceTs() { }	0x851DA0	218397	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_GetCashItemCountExpiringResourceAmount() { }	0x851D80	218401	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_RespawnCooldownEndTs() { }	0x851D70	218405	
+PlayerBattleData	Models.Data	5020	217891	method		public TattoosData get_Tattoos() { }	0x851D60	218409	
+PlayerBattleData	Models.Data	5020	217891	method		public CrimesData get_Crimes() { }	0x851D90	218413	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_ImprisonmentYears() { }	0x851EF0	218417	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_ClaimedImprisonmentYears() { }	0x851F70	218421	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<PrisonEnterTypeDescription> get_PrisonEnterType() { }	0x851DC0	218425	
+PlayerBattleData	Models.Data	5020	217891	method		public RealmAssetsValuesData get_RealmAssetsValues() { }	0x851E30	218429	
+PlayerBattleData	Models.Data	5020	217891	method		public PrimitiveData<bool> get_IsRealmSessionConvertedToYears() { }	0x852090	218433	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_BeforePrisonRealmId() { }	0x852080	218437	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<RegionClusterDescription> get_BeforePrisonRealmCluster() { }	0x866BA0	218441	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_BeforePrisonRealmImprisonmentYears() { }	0x866520	218445	
+PlayerBattleData	Models.Data	5020	217891	method		public ImprisonmentYearsDailyLimitData get_ImprisonmentYearsDailyLimit() { }	0x866BB0	218449	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<TutorialStepDescription> get_TutorialStep() { }	0x851FE0	218453	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_TutorialLastStepTs() { }	0x866BD0	218457	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_UpgradesHolderCarEntityId() { }	0x851F40	218461	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<CarUpgradesHolderTypeDescription> get_CarUpgradesHolderType() { }	0x866730	218465	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_PersonalDisconnectTs() { }	0x8669D0	218469	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<SectorDescription> get_SelfSector() { }	0x851EA0	218473	
+PlayerBattleData	Models.Data	5020	217891	method		public FirstAidCabinetPlayerData get_FirstAidCabinets() { }	0x851FA0	218477	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_CopSalary() { }	0x851EB0	218481	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_HoldingCellReleaseTs() { }	0x851E70	218485	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<int> get_RobberAuthorityPoints() { }	0x851EE0	218489	
+PlayerBattleData	Models.Data	5020	217891	method		public CharacterSpawnedVehicleData get_SpawnedVehicleData() { }	0x852020	218493	
+PlayerBattleData	Models.Data	5020	217891	method		public PrimitiveData<bool> get_IsCopRewardBoxEmpty() { }	0x851F50	218497	
+PlayerBattleData	Models.Data	5020	217891	method		public PrimitiveData<int> get_CopRewardBoxEntityId() { }	0x851DF0	218501	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<CopPresetDescription> get_CopPreset() { }	0x852040	218505	
+PlayerBattleData	Models.Data	5020	217891	method		public IReferenceMapData<PoliceBadgeDescription, IPrimitiveData<int>> get_BackupInventoryPoliceBadges() { }	0x851DD0	218509	
+PlayerBattleData	Models.Data	5020	217891	method		public WantedPointsData get_WantedPoints() { }	0x852000	218513	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_CopCryBuffEndTs() { }	0x851DE0	218517	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_CopSirenBuffEndTs() { }	0x851E20	218521	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_CopReinforcementBuffEndTs() { }	0x851E10	218525	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<bool> get_EOSIsRequesting() { }	0x851FB0	218529	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_EOSUpdateRoomTokenCooldownEndTs() { }	0x851FF0	218533	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<string> get_EOSClientBaseUrl() { }	0x851ED0	218537	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<string> get_EOSRoomToken() { }	0x851FC0	218541	
+PlayerBattleData	Models.Data	5020	217891	method		public UnlockedVendorTreeNodesData get_UnlockedVendorTreeNodes() { }	0x851F20	218545	
+PlayerBattleData	Models.Data	5020	217891	method		public CharacterLaunderingData get_CharacterLaundering() { }	0x852030	218549	
+PlayerBattleData	Models.Data	5020	217891	method		public CashAmountData get_RouletteReward() { }	0x8665F0	218553	
+PlayerBattleData	Models.Data	5020	217891	method		public PrimitiveData<int> get_PersonalRepositoryEntityId() { }	0x866600	218557	
+PlayerBattleData	Models.Data	5020	217891	method		public PrimitiveData<int> get_PoliceBadgeRepositoryEntityId() { }	0x866B90	218561	
+PlayerBattleData	Models.Data	5020	217891	method		public IReferenceMapData<PoliceBadgeDescription, IPrimitiveData<int>> get_PoliceBadgeRepositoryAmounts() { }	0x866940	218565	
+PlayerBattleData	Models.Data	5020	217891	method		public CurrencyExchangeExpiringResourceData get_CurrencyExchangeExpiringResource() { }	0x866910	218569	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_VipEndTs() { }	0x866780	218573	
+PlayerBattleData	Models.Data	5020	217891	method		public MailboxData get_Mailbox() { }	0x866790	218577	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_MailboxLastChangeTs() { }	0x866A30	218581	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<long> get_CopRecruitingReadyCheckEndTs() { }	0x866A20	218585	
+PlayerBattleData	Models.Data	5020	217891	method		public AchievementsData get_Achievements() { }	0x866AA0	218589	
+PlayerBattleData	Models.Data	5020	217891	method		public PrimitiveData<bool> get_IsDebtPaid() { }	0x8665A0	218593	
+PlayerBattleData	Models.Data	5020	217891	method		public PrimitiveData<bool> get_IsDebtImprisonmentYearsBonusUsed() { }	0x866590	218597	
+PlayerBattleData	Models.Data	5020	217891	method		public UsedTransactionsData get_UsedTransactions() { }	0x866B50	218601	
+PlayerBattleData	Models.Data	5020	217891	method		public BattlePassPointsData get_BattlePassPoints() { }	0x866C80	218605	
+PlayerBattleData	Models.Data	5020	217891	method		public IPrimitiveData<bool> get_BattlePassPointsOverflowToggle() { }	0x866760	218609	
+PlayerBattleData	Models.Data	5020	217891	method		public BattlePassesData get_BattlePasses() { }	0x866890	218613	
+PlayerCameraModel	Game.Battle.Entities.Player.Models	7953	337892	field	0x10	<FollowPosition>k__BackingField		337896	false
+PlayerCameraModel	Game.Battle.Entities.Player.Models	7953	337892	field	0x1C	<ShoulderSwitchProgress>k__BackingField		337898	false
+PlayerCameraModel	Game.Battle.Entities.Player.Models	7953	337892	method		public Vector3 get_FollowPosition() { }	0x8AC610	337907	
+PlayerCameraModel	Game.Battle.Entities.Player.Models	7953	337892	method		public void set_FollowPosition(Vector3 value) { }	0x8AC640	337911	
+PlayerCameraModel	Game.Battle.Entities.Player.Models	7953	337892	method		public float get_ShoulderSwitchProgress() { }	0x8485B0	337915	
+PlayerCameraModel	Game.Battle.Entities.Player.Models	7953	337892	method		public void set_ShoulderSwitchProgress(float value) { }	0x8485C0	337919	
+PlayerCameraModel	Game.Battle.Entities.Player.Models	7953	337892	method		public void .ctor() { }	0x708710	337922	
+PlayerShotsModel	Game.Battle.EntityModel.Player	8775	366508	field	0x10	Items		366512	false
+PlayerShotsModel	Game.Battle.EntityModel.Player	8775	366508	method		public void .ctor() { }	0xBA2200	366516	
+RecoilModel	Game.Battle.Entities.Player.Recoil	7911	336255	field	0x10	RecoilOffset		336258	false
+RecoilModel	Game.Battle.Entities.Player.Recoil	7911	336255	method		public void .ctor() { }	0x708710	336262	
+WeaponMagazineModel	Models.Models.WeaponMagazine	3376	153386	field	0x10	_weaponModel		153389	false
+WeaponMagazineModel	Models.Models.WeaponMagazine	3376	153386	field	0x18	_equipAmmo		153390	false
+WeaponMagazineModel	Models.Models.WeaponMagazine	3376	153386	field	0x20	_selectedQuickSlot		153391	false
+WeaponMagazineModel	Models.Models.WeaponMagazine	3376	153386	method		public void .ctor(IWeaponModel weaponModel, IEquipAmmoModel equipAmmo, SelectedQuickSlotModel selectedQuickSlot) { }	0x856390	153399	
+WeaponMagazineModel	Models.Models.WeaponMagazine	3376	153386	method		public int get_Amount() { }	0x412C790	153402	
+WeaponMagazineModel	Models.Models.WeaponMagazine	3376	153386	method		public void set_Amount(int value) { }	0x412C7E0	153405	
+WeaponMagazineModel	Models.Models.WeaponMagazine	3376	153386	method		public bool IsEmpty() { }	0x412C5B0	153408	
+WeaponMagazineModel	Models.Models.WeaponMagazine	3376	153386	method		public bool IsFull() { }	0x412C610	153411	
+WeaponMagazineModel	Models.Models.WeaponMagazine	3376	153386	method		private IAmmoModel get_Ammo() { }	0x412C710	153414	
+CoinsModel	Models.Models.Coins	4086	183325	field	0x10	_coinsData		183328	false
+CoinsModel	Models.Models.Coins	4086	183325	field	0x18	_maxCount		183329	false
+CoinsModel	Models.Models.Coins	4086	183325	method		public void .ctor(IPrimitiveData<int> coinsData, int maxCount) { }	0x7088F0	183336	
+CoinsModel	Models.Models.Coins	4086	183325	method		public int get_Value() { }	0x41FB600	183339	
+CoinsModel	Models.Models.Coins	4086	183325	method		public void Inc(int count) { }	0x41FB3D0	183342	
+CoinsModel	Models.Models.Coins	4086	183325	method		private void Inc(IPrimitiveData<int> data, int count) { }	0x41FB4C0	183345	
+CoinsModel	Models.Models.Coins	4086	183325	method		public void Dec(int amount) { }	0x41FB350	183348	
+CoinsModel	Models.Models.Coins	4086	183325	method		public void Init(int amount) { }	0x41FB5B0	183351	
+CoinsModel	Models.Models.Coins	4086	183325	method		public void Clear() { }	0x41FB300	183354	
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x10	_predictedInputsModel		277755	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x18	_dataTickModel		277756	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x20	_predictedInputsModelUpdater		277757	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x28	_battleConnectionInfo		277758	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x30	_forceSendInputUpdater		277759	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x38	_battleInputUpdater		277760	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x40	_sendBattleInputDataUpdater		277761	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x48	_simulatePreviousTicksUpdater		277762	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x50	_simulateNewTickUpdater		277763	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x58	_playerSkeletonUpdater		277764	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x60	_characterControlEnabledUpdater		277765	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x68	_inputsUpdater		277766	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x70	_itemSendMessageUpdater		277767	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x78	_focusKeeperPositionUpdater		277768	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x80	_predictionExtraTimeModelUpdater		277769	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x88	_playerCargoSellsUpdater		277770	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x90	_hitBoxesUpdater		277771	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x98	_unsetItemUpdater		277772	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0xA0	_containerDeferredOpenUpdater		277773	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0xA8	_playerVehicleSpawnersUpdater		277774	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0xB0	_playerCopJobViewUpdater		277775	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0xB8	_taxPointViewUpdater		277776	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0xC0	_clearCharacterInSmokescreenModelUpdater		277777	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0xC8	_regularGridUpdater		277778	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0xD0	_particleEffectUpdater		277779	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0xD8	_trafficLightSystemsUpdater		277780	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0xE0	_playerTeleportUpdater		277781	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0xE8	_battleToMainMenuUpdater		277782	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0xF0	_copsChatUpdater		277783	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0xF8	_battleChatInputUpdater		277784	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x100	_locationConstraintIslandsUpdater		277785	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	field	0x108	_inventoryProgressUpdater		277786	false
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	method		public void .ctor(IBattleInputDataModel battleInputDataModel, IPredictedInputsModel predictedInputsModel, TimeModel time, BattleModel battleModel, GlobalModel globalModel, IDataTickModel dataTickModel, IRoomConnections roomConnections, PredictionSimulationModel predictionSimulationModel, LastSimulatedTickModel lastSimulatedTickModel, IBattleEntitiesModel battleEntitiesModel, LocationScreenViewModel locationScreenViewModel, Transform topDialogParent, RoomConnectionInfo battleConnectionInfo, IRegisterDisposable registerDisposable, BattleScreenContent battleScreenContent, InputHandlersManager inputHandlersManager, InputActions inputActions, IBattleUiView battleUiView, ITargetSubsystem targetSubsystem, AckSnapshotsModel ackSnapshotsModel, IRoomConnection roomConnection, HideObjectViewsDictionaryModel hideObjectViewsDictionaryModel, HitBoxesModel hitBoxesModel, HitBoxesModel playerDebugHitBoxesModel, BattleModeDescription battleMode, CrouchStandUpModel crouchStandUpModel, CrouchSitDownModel crouchSitDownModel, GlobalScreenContent globalScreenContent, NetworkStatusModel networkStatusModel, IBattleData battleData, ClickableItemsModel<CodexBuffsDescription> buffsClickableItemsModel, BattleSettingsDescription battleSettings, UpdaterPool updaterPool, SphereCastModel sphereCastModel) { }	0x889980	277790	
+BattlePlayerUpdater	Game.Battle.Player	6353	277752	method		public void Update() { }	0x889520	277793	

@@ -1,0 +1,26 @@
+# Freebase — game offsets
+
+Public offset reference for the Freebase game builds. This repository contains **offsets and research notes only**. Cheat source and binaries live in private repositories.
+
+| Game | Build | Files |
+| --- | --- | --- |
+| ROB RUN | 27754565 (2026-12-29 update) | [`ROB-RUN/27754565/ROB-RUN_OFFSETS_2026-12-29.txt`](ROB-RUN/27754565/ROB-RUN_OFFSETS_2026-12-29.txt) |
+| ROB RUN | 27672270 | `ROB-RUN/27672270/` — `SDK_CHAIN_MAP_27672270.md`, `rva_map_27672270.json` |
+| ROB RUN | 27506826 | `ROB-RUN/27506826/offsets_27506826.tsv` |
+| ARC Raiders | CL-1479628 | `ARC-RAIDERS/CL-1479628/` — `offsets.ini`, `offsets.h`, `ARC_Raiders_offsets_CL-1479628.txt` |
+| VALORANT | 13.11 · 6022148 | `VALORANT/6022148/research_offsets.md` |
+| WARDOGS | CL-548173 | `WARDOGS/CL-548173/offsets.h` |
+| R6S | 27413004 | `R6S/27413004/` — `offsets.ini`, `offsets.json`, `README.md` |
+| Roblox Rivals | 52ce6b53 | `ROBLOX/52ce6b53/rbxoffsets_52ce6b53_verified.hpp` / `.json` |
+
+## ROB RUN 27754565
+
+The 2026-12-29 update file is the full catalog dump for Steam build **27754565** (Unity 6000.3.29f1, IL2CPP metadata v39). GLYPH v0.8 supports 27754565 and keeps 27672270 support; see the private `informent/GLYPH` repo (release `v0.8`) for the source and binary bundle.
+
+## Notes
+
+- Offsets are version-specific. A game update needs a fresh dump.
+- VALORANT offsets are embedded in the private source; `research_offsets.md` is the documented research record.
+- R6S offsets are partial/runtime-verified; read `R6S/27413004/README.md` before using.
+- No cheat binaries, tokens, cookies or account data belong here.
+- Use at your own risk. No ban guarantee.

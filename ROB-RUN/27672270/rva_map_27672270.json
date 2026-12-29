@@ -1,0 +1,21 @@
+{
+  "_comment": "GUPS rename-map candidates for build 27672270. verification=sdk-structural means: RVA/name derived from structural mapping + public script.json cross-check, NOT live-confirmed. Probe reports these as PASS-[sdk-structural]/UNKNOWN, never STALE, and chains stay verified_for=null (writes locked) until M3 VM live check. Sources: _COMMAND/ATLAS_MAPPING.md, Lens outbox 2026-12-27.",
+  "battle_model": {
+    "rva": "0x8AD3028",
+    "name": "zdd",
+    "verification": "sdk-structural",
+    "source": "ATLAS_MAPPING.md Finding 1: zdd TDI 6580, first 201 field offsets identical to old Game.Battle.BattleModel (+2 tail fields 0x658/0x660); TypeInfo RVA cross-checked in public 27672270 script.json (zdd_TypeInfo Address=145567784). Lens 2026-12-27 confirms zdd = BattleModel. Live confirmation pending (M3 VM)."
+  },
+  "camera_kjt": {
+    "rva": "0x8B82F68",
+    "name": "kjt",
+    "verification": "sdk-structural",
+    "source": "Lens outbox 2026-12-27: real BattleCameraModel successor (TDI 9824, dump line 504173) at zdd+0x360; layout prior Quat@0x10/0x20/0x30, V3@0x40/0x4C/0x58/0x64, floats@0x70/0x74; SetPositionAndRotation=dzkk 0x12B20C0. script.json cross-check: kjt_TypeInfo Address=146288488=0x8B82F68. MEDIUM confidence; NOT a write gate; live confirmation pending (M3 VM)."
+  },
+  "screen_pzt": {
+    "rva": "0x8B01A28",
+    "name": "pzt",
+    "verification": "sdk-structural",
+    "source": "Lens outbox 2026-12-27 + ATLAS_MAPPING.md Finding 5: UI screen model / marker occupying zdd+0x358 (pzt:ttg:tpq; NO Quat/float fields) - NOT the camera; old camera basis DEAD in this slot. script.json cross-check: pzt_TypeInfo Address=145758760=0x8B01A28. NOTE: earlier P2 quote of 0x8AF26E8 for pzt matched nothing in script.json - superseded. Report-only."
+  }
+}
