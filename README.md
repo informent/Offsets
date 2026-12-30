@@ -22,7 +22,7 @@ The 2026-12-29 update file is the full catalog dump for Steam build **27754565**
 
 Verified rbxoffsets dump for Roblox Player **0.751.0.7511608** (`version-dad5a61e875c45b3`), 1697 offsets. Against 52ce6b53 the only changed value in the shared reflected set is `FakeDataModel.Pointer` (`0x940D350` -> `0x940F410`).
 
-The dump does not include the engine-internal fields NOCTURNE needs (VisualEngine global, ViewMatrix, Camera CFrame, Player Character/Team, Primitive velocity and collide flags). NOCTURNE stays on 52ce6b53 until those are pulled from a live dad5a client and added here.
+The reflected dump does not include the engine-internal globals. Those were pulled from a live dad5a client for NOCTURNE v0.7.0: `VisualEngine` is `0x8E898F8`, `FakeDataModel` is `0x940F410`, and `VisualEngine::ViewMatrix` stays `0x1B0`. The layout offsets carried over from 52ce6b53. See [`ROBLOX/dad5a61e/NOCTURNE_engine_globals.md`](ROBLOX/dad5a61e/NOCTURNE_engine_globals.md).
 
 ## Notes
 
