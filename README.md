@@ -1,4 +1,4 @@
-# Freebase — game offsets
+# Freebase - game offsets
 
 Public offset reference for the Freebase game builds. This repository contains **offsets and research notes only**. Cheat source and binaries live in private repositories.
 
