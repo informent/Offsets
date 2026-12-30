@@ -12,10 +12,17 @@ Public offset reference for the Freebase game builds. This repository contains *
 | WARDOGS | CL-548173 | `WARDOGS/CL-548173/offsets.h` |
 | R6S | 27413004 | `R6S/27413004/` — `offsets.ini`, `offsets.json`, `README.md` |
 | Roblox Rivals | 52ce6b53 | `ROBLOX/52ce6b53/rbxoffsets_52ce6b53_verified.hpp` / `.json` |
+| Roblox Rivals | dad5a61e | `ROBLOX/dad5a61e/rbxoffsets_dad5a61e_verified.hpp` / `.json` |
 
 ## ROB RUN 27754565
 
 The 2026-12-29 update file is the full catalog dump for Steam build **27754565** (Unity 6000.3.29f1, IL2CPP metadata v39). GLYPH v0.8 supports 27754565 and keeps 27672270 support; see the private `informent/GLYPH` repo (release `v0.8`) for the source and binary bundle.
+
+## Roblox Rivals dad5a61e
+
+Verified rbxoffsets dump for Roblox Player **0.751.0.7511608** (`version-dad5a61e875c45b3`), 1697 offsets. Against 52ce6b53 the only changed value in the shared reflected set is `FakeDataModel.Pointer` (`0x940D350` -> `0x940F410`).
+
+The dump does not include the engine-internal fields NOCTURNE needs (VisualEngine global, ViewMatrix, Camera CFrame, Player Character/Team, Primitive velocity and collide flags). NOCTURNE stays on 52ce6b53 until those are pulled from a live dad5a client and added here.
 
 ## Notes
 
